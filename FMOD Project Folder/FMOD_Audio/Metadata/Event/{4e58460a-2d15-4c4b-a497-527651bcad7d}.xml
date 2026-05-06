@@ -132,6 +132,12 @@
 		<property name="distanceRolloffType">
 			<value>3</value>
 		</property>
+		<property name="maximumDistance">
+			<value>8</value>
+		</property>
+		<property name="overrideRange">
+			<value>true</value>
+		</property>
 	</object>
 	<object class="MixerBusFader" id="{ce5a2111-a53c-4612-ae39-eda1a06fc8d4}" />
 	<object class="MixerBusFader" id="{c1b4712d-0d69-4502-9dc8-0f8e70b029ea}" />
