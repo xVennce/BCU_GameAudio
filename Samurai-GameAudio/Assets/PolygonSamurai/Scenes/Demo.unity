@@ -63017,6 +63017,14 @@ MonoBehaviour:
   mountainLayerMask:
     serializedVersion: 2
     m_Bits: 1024
+  playerHeight: 0
+  windHeightAudio:
+    Guid:
+      Data1: -678186164
+      Data2: 1321568955
+      Data3: 2057713341
+      Data4: 1410165090
+    Path: event:/VEB-Events/Wind/WindParameters
 --- !u!1001 &847977068
 PrefabInstance:
   m_ObjectHideFlags: 0

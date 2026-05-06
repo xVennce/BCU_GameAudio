@@ -104,7 +104,7 @@ MonoBehaviour:
   isInGrass: 0
   movementThreshold: 0.1
   grassSoundTimer: 0
-  grassSoundInterval: 1
+  grassSoundInterval: 0.5
   GrassFootStepEvent:
     Guid:
       Data1: 1674028181
