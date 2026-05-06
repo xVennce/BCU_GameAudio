@@ -11,8 +11,8 @@ GameObject:
   - component: {fileID: 479378}
   - component: {fileID: 3319604}
   - component: {fileID: 2383650}
-  - component: {fileID: 4225833014642147009}
-  - component: {fileID: 7269734936387274065}
+  - component: {fileID: 7242023798053890204}
+  - component: {fileID: 104620780171210311}
   m_Layer: 0
   m_Name: SM_Env_Bamboo_Group_03
   m_TagString: Untagged
@@ -30,7 +30,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.668736, y: 0.6687359, z: 0.6687359}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -88,8 +88,8 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &4225833014642147009
-BoxCollider:
+--- !u!135 &7242023798053890204
+SphereCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -107,9 +107,9 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 3.9055345, y: 4.344663, z: 4.186109}
-  m_Center: {x: -0.11474128, y: 2.1723309, z: 0.19564995}
---- !u!114 &7269734936387274065
+  m_Radius: 2
+  m_Center: {x: 0.0000009536743, y: 2.172331, z: 0.0000076293945}
+--- !u!114 &104620780171210311
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -118,18 +118,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 147186}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 73cccdfda0b02234ca378b3c4617d7ea, type: 3}
+  m_Script: {fileID: 11500000, guid: 621ef574a02fb44798f512611d648c1f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  player: {fileID: 0}
-  isInGrass: 0
-  movementThreshold: 0.1
-  grassSoundTimer: 0
-  grassSoundInterval: 0.5
-  GrassFootStepEvent:
+  Grass_Sound_Noise:
     Guid:
-      Data1: 1674028181
-      Data2: 1122480426
-      Data3: 829662386
-      Data4: -865559222
-    Path: event:/VEB-Events/LongGrassSounds/LongGrass
+      Data1: 1245546027
+      Data2: 1228064925
+      Data3: -917752390
+      Data4: 1580258992
+    Path: event:/JRE-Events/Other sounds/Grass sounds

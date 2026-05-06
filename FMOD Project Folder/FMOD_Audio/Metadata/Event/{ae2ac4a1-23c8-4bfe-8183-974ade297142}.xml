@@ -89,6 +89,9 @@
 	</object>
 	<object class="MixerBusPanner" id="{f44213e8-8ee0-4742-a31e-4b2a20aaec01}" />
 	<object class="SingleSound" id="{f494aacb-a744-4141-a41a-0ec2494f021b}">
+		<property name="start">
+			<value>9</value>
+		</property>
 		<property name="length">
 			<value>9</value>
 		</property>
@@ -102,12 +105,12 @@
 			<destination>{c108616f-e356-4e73-8fa6-b1ddc2c2dd06}</destination>
 		</relationship>
 		<relationship name="audioFile">
-			<destination>{5760a7db-625f-451e-9c7a-14715f36d264}</destination>
+			<destination>{e5b9ed97-d663-4d5b-82f2-70787f3be44c}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{4768ab99-70c0-4af6-b916-5a5a584ca56d}">
 		<property name="volume">
-			<value>-5</value>
+			<value>-16</value>
 		</property>
 		<property name="name">
 			<value>Audio 1</value>
@@ -154,7 +157,7 @@
 	<object class="MixerBusFader" id="{6f635296-587c-46b7-9148-6c0dfb2f8ce9}" />
 	<object class="AutomationPoint" id="{74e636a5-7720-4a5e-9e39-24d41943e283}">
 		<property name="position">
-			<value>0</value>
+			<value>9</value>
 		</property>
 		<property name="value">
 			<value>0</value>
@@ -165,7 +168,7 @@
 	</object>
 	<object class="AutomationPoint" id="{8d15cf06-700c-493f-be7b-ce49ed826fef}">
 		<property name="position">
-			<value>0.20000000000000001</value>
+			<value>9.1999999999999993</value>
 		</property>
 		<property name="value">
 			<value>1</value>
@@ -173,7 +176,7 @@
 	</object>
 	<object class="AutomationPoint" id="{7d24b2ed-177c-450f-9c49-eb0e3103994f}">
 		<property name="position">
-			<value>1.0320000000000036</value>
+			<value>10.032000000000007</value>
 		</property>
 		<property name="value">
 			<value>1</value>
@@ -184,7 +187,7 @@
 	</object>
 	<object class="AutomationPoint" id="{9fa0b55d-bd16-484f-8258-c9ba6656dfd9}">
 		<property name="position">
-			<value>9</value>
+			<value>17.999999999999982</value>
 		</property>
 		<property name="value">
 			<value>0</value>

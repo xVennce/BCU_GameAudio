@@ -14,7 +14,7 @@ public class Man_at_pond_voice : MonoBehaviour
     void Start()
     {
         Man_at_pond_Instance = RuntimeManager.CreateInstance(Man_at_pond);
-        Collision_Count = 0;
+        Collision_Count = -1;
     }
 
     // Update is called once per frame
@@ -28,25 +28,11 @@ public class Man_at_pond_voice : MonoBehaviour
         if (player.CompareTag("Player"))
         {
             
-
-            if (Collision_Count==1)
-            {
-                Collision_Count--;
-                print(Collision_Count);
-
-                Man_at_pond_Instance.setParameterByName("Man at pond", Collision_Count);
-                Man_at_pond_Instance.start();
-            }
-
-            if (Collision_Count ==0)
+            if (Collision_Count <= 1)
             {
                 Collision_Count++;
-                print(Collision_Count);
-
-                Man_at_pond_Instance.setParameterByName("Man at pond", Collision_Count);
-                Man_at_pond_Instance.start();
             }
-            
+
 
 
             print(Collision_Count);

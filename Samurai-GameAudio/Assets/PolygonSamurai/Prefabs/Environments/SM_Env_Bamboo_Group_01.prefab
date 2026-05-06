@@ -11,8 +11,8 @@ GameObject:
   - component: {fileID: 425318}
   - component: {fileID: 3338338}
   - component: {fileID: 2396506}
-  - component: {fileID: 63015269388230602}
-  - component: {fileID: 959391297421494675}
+  - component: {fileID: 7568576164650231630}
+  - component: {fileID: 7397285457573205510}
   m_Layer: 0
   m_Name: SM_Env_Bamboo_Group_01
   m_TagString: Untagged
@@ -88,32 +88,8 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!114 &63015269388230602
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 158746}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 73cccdfda0b02234ca378b3c4617d7ea, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  player: {fileID: 0}
-  isInGrass: 0
-  movementThreshold: 0.1
-  grassSoundTimer: 0
-  grassSoundInterval: 0.5
-  GrassFootStepEvent:
-    Guid:
-      Data1: 1674028181
-      Data2: 1122480426
-      Data3: 829662386
-      Data4: -865559222
-    Path: event:/VEB-Events/LongGrassSounds/LongGrass
---- !u!65 &959391297421494675
-BoxCollider:
+--- !u!135 &7568576164650231630
+SphereCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -131,5 +107,24 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1.8716811, y: 3.7553613, z: 2.3331318}
-  m_Center: {x: 0.06360704, y: 1.8776807, z: -0.10512447}
+  m_Radius: 0.5
+  m_Center: {x: -0.0000009536743, y: 1.8776807, z: 0.000015258789}
+--- !u!114 &7397285457573205510
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 158746}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 621ef574a02fb44798f512611d648c1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Grass_Sound_Noise:
+    Guid:
+      Data1: 1245546027
+      Data2: 1228064925
+      Data3: -917752390
+      Data4: 1580258992
+    Path: event:/JRE-Events/Other sounds/Grass sounds

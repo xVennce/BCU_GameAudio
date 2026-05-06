@@ -100,6 +100,9 @@
 	</object>
 	<object class="MixerBusPanner" id="{5a2f26eb-79fa-4ecc-a12b-44537f776706}" />
 	<object class="MultiSound" id="{a0b859b9-286a-433c-a08c-1af629016df5}">
+		<property name="volume">
+			<value>-15</value>
+		</property>
 		<property name="playlistMode">
 			<value>1</value>
 		</property>
