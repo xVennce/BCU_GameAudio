@@ -34926,6 +34926,14 @@ PrefabInstance:
       propertyPath: m_Cam
       value: 
       objectReference: {fileID: 656592858}
+    - target: {fileID: 9085506395689098931, guid: 7737647c22c1fc64a88d5cd030c352ce, type: 3}
+      propertyPath: EventPlayTrigger
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9085506395689098931, guid: 7737647c22c1fc64a88d5cd030c352ce, type: 3}
+      propertyPath: EventStopTrigger
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -143106,6 +143114,7 @@ GameObject:
   - component: {fileID: 1971139672}
   - component: {fileID: 1971139673}
   - component: {fileID: 1971139674}
+  - component: {fileID: 1971139675}
   m_Layer: 0
   m_Name: Pressed E to Pick Up (Leek)
   m_TagString: Untagged
@@ -143195,6 +143204,37 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 40467f5d90d16403d8e75be4c40af638, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &1971139675
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1971139671}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 1070156582
+      Data2: 1167067714
+      Data3: -892982391
+      Data4: -432961277
+    Path: event:/NS-Events/FX and UI/NS Veg Pickup
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &1971142567
 PrefabInstance:
   m_ObjectHideFlags: 0
