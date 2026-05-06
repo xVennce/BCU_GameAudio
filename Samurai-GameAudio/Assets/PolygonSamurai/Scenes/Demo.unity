@@ -11133,6 +11133,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 494518, guid: 5c21d3ac5e1ee174aa93596412fe09bd, type: 3}
   m_PrefabInstance: {fileID: 159041905}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &160127773 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 158746, guid: 4fea5a90bb0cca941a178051e6ea4b54, type: 3}
+  m_PrefabInstance: {fileID: 1219618851}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &160345450
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11540,6 +11545,11 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 491472, guid: e6fad05c4d5f2224aaa5c991267146d3, type: 3}
   m_PrefabInstance: {fileID: 164064539}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &165709135 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 147186, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
+  m_PrefabInstance: {fileID: 359549766}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &166665487
 PrefabInstance:
@@ -17125,6 +17135,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 491472, guid: e6fad05c4d5f2224aaa5c991267146d3, type: 3}
   m_PrefabInstance: {fileID: 230306451}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &230592053 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 158746, guid: 4fea5a90bb0cca941a178051e6ea4b54, type: 3}
+  m_PrefabInstance: {fileID: 1613916081}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &231281060
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -22130,7 +22145,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 147186, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1071550175}
+    - targetCorrespondingSourceObject: {fileID: 147186, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1071550174}
   m_SourcePrefab: {fileID: 100100000, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
 --- !u!4 &298172391 stripped
 Transform:
@@ -26553,13 +26574,59 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 147186, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 359549771}
+    - targetCorrespondingSourceObject: {fileID: 147186, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 359549770}
   m_SourcePrefab: {fileID: 100100000, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
 --- !u!4 &359549767 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 479378, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
   m_PrefabInstance: {fileID: 359549766}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &359549770
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 165709135}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 621ef574a02fb44798f512611d648c1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Grass_Sound_Noise:
+    Guid:
+      Data1: 1245546027
+      Data2: 1228064925
+      Data3: -917752390
+      Data4: 1580258992
+    Path: event:/JRE-Events/Other sounds/Grass sounds
+--- !u!135 &359549771
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 165709135}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 2
+  m_Center: {x: 0.000016212463, y: 2.1723292, z: -0.0000076293945}
 --- !u!1001 &359620613
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -27837,9 +27904,6 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 192602, guid: f613fa6361aad2d46bcd3644f1a9b0b6, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 380188999}
-    - targetCorrespondingSourceObject: {fileID: 192602, guid: f613fa6361aad2d46bcd3644f1a9b0b6, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 380188998}
   m_SourcePrefab: {fileID: 100100000, guid: f613fa6361aad2d46bcd3644f1a9b0b6, type: 3}
 --- !u!4 &380188994 stripped
@@ -27859,34 +27923,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c08c5090b799945f5a5981277cc3390c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Bridge_Soldier_Voiceline:
+  Bridge_Solider:
     Guid:
       Data1: 300908736
       Data2: 1262843312
       Data3: 2147088047
       Data4: -2057425649
     Path: event:/JRE-Events/Other dialogue/Bridge Soldier
---- !u!135 &380188999
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 154631386}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 5
-  m_Center: {x: 1.2671628, y: 0.5105226, z: 0.000076293945}
 --- !u!1001 &380917220
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -50832,6 +50875,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4044178915669558, guid: b8f15482c1461834ba4940cda5faeda2, type: 3}
   m_PrefabInstance: {fileID: 2022298086}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &679137309 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 135904, guid: c3f8f1a1e2a428a4caaa99166d9b94fe, type: 3}
+  m_PrefabInstance: {fileID: 1264259722}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &679749308
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -62502,6 +62550,11 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 160868496}
   m_SourcePrefab: {fileID: 100100000, guid: 3644d4550a4567b4586e8f9659c351d6, type: 3}
+--- !u!1 &833429879 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 147186, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
+  m_PrefabInstance: {fileID: 940719465}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &834172019
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -64119,6 +64172,11 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 461992, guid: 6ace688fef2f41d43a4e8eeab19c9523, type: 3}
   m_PrefabInstance: {fileID: 864447632}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &865807477 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 135904, guid: c3f8f1a1e2a428a4caaa99166d9b94fe, type: 3}
+  m_PrefabInstance: {fileID: 1900659547}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &866853387
 PrefabInstance:
@@ -69253,13 +69311,59 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 147186, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 940719470}
+    - targetCorrespondingSourceObject: {fileID: 147186, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 940719469}
   m_SourcePrefab: {fileID: 100100000, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
 --- !u!4 &940719466 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 479378, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
   m_PrefabInstance: {fileID: 940719465}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &940719469
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 833429879}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 621ef574a02fb44798f512611d648c1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Grass_Sound_Noise:
+    Guid:
+      Data1: 1245546027
+      Data2: 1228064925
+      Data3: -917752390
+      Data4: 1580258992
+    Path: event:/JRE-Events/Other sounds/Grass sounds
+--- !u!135 &940719470
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 833429879}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 2
+  m_Center: {x: -0.00000667572, y: 2.1723313, z: 0.000007867813}
 --- !u!1 &940914053
 GameObject:
   m_ObjectHideFlags: 0
@@ -69651,6 +69755,11 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 496962, guid: bf927057f20014040b17e9dcc8dd8ecb, type: 3}
   m_PrefabInstance: {fileID: 941074208}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &941916809 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1473767172460428, guid: b8f15482c1461834ba4940cda5faeda2, type: 3}
+  m_PrefabInstance: {fileID: 1791486629}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &942271655
 PrefabInstance:
@@ -72647,6 +72756,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 404456, guid: 9b03bcaec6bdf4a419f2aca4afd239c9, type: 3}
   m_PrefabInstance: {fileID: 979811344}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &980574230 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 147186, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
+  m_PrefabInstance: {fileID: 2061452163}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &981945196
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -74301,7 +74415,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 147186, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1360964513}
+    - targetCorrespondingSourceObject: {fileID: 147186, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1360964512}
   m_SourcePrefab: {fileID: 100100000, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
 --- !u!4 &1010750968 stripped
 Transform:
@@ -78309,6 +78429,46 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4044178915669558, guid: b8f15482c1461834ba4940cda5faeda2, type: 3}
   m_PrefabInstance: {fileID: 1791486629}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1067063849
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 941916809}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c08c5090b799945f5a5981277cc3390c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Bridge_Solider:
+    Guid:
+      Data1: -693999353
+      Data2: 1231631402
+      Data3: 1829773474
+      Data4: -542457646
+    Path: event:/JRE-Events/Other dialogue/Bridge Soldier
+--- !u!135 &1067063850
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 941916809}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 10
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1001 &1068024631
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -78479,6 +78639,51 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 491472, guid: e6fad05c4d5f2224aaa5c991267146d3, type: 3}
   m_PrefabInstance: {fileID: 1069672780}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1071550171 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 147186, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
+  m_PrefabInstance: {fileID: 298172390}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1071550174
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1071550171}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 621ef574a02fb44798f512611d648c1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Grass_Sound_Noise:
+    Guid:
+      Data1: 1245546027
+      Data2: 1228064925
+      Data3: -917752390
+      Data4: 1580258992
+    Path: event:/JRE-Events/Other sounds/Grass sounds
+--- !u!135 &1071550175
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1071550171}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 2
+  m_Center: {x: -0.00000667572, y: 2.172331, z: 0.000007629395}
 --- !u!1001 &1071855305
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -84783,6 +84988,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 479378, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
   m_PrefabInstance: {fileID: 1169059765}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1171188789 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 158746, guid: 4fea5a90bb0cca941a178051e6ea4b54, type: 3}
+  m_PrefabInstance: {fileID: 1377620013}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1171730616
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -87722,6 +87932,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 428836, guid: 973635a74c373f64786c1a722a86f646, type: 3}
   m_PrefabInstance: {fileID: 2092013997}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1212113876 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 147186, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
+  m_PrefabInstance: {fileID: 1817207239}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1212195108
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -88175,13 +88390,59 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 158746, guid: 4fea5a90bb0cca941a178051e6ea4b54, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1219618856}
+    - targetCorrespondingSourceObject: {fileID: 158746, guid: 4fea5a90bb0cca941a178051e6ea4b54, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1219618855}
   m_SourcePrefab: {fileID: 100100000, guid: 4fea5a90bb0cca941a178051e6ea4b54, type: 3}
 --- !u!4 &1219618852 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 425318, guid: 4fea5a90bb0cca941a178051e6ea4b54, type: 3}
   m_PrefabInstance: {fileID: 1219618851}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1219618855
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 160127773}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 621ef574a02fb44798f512611d648c1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Grass_Sound_Noise:
+    Guid:
+      Data1: 1245546027
+      Data2: 1228064925
+      Data3: -917752390
+      Data4: 1580258992
+    Path: event:/JRE-Events/Other sounds/Grass sounds
+--- !u!135 &1219618856
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 160127773}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5
+  m_Center: {x: -0.000012397766, y: 1.8776807, z: 0.000019073486}
 --- !u!1001 &1219690228
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -88918,7 +89179,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 147186, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2141391630}
+    - targetCorrespondingSourceObject: {fileID: 147186, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2141391629}
   m_SourcePrefab: {fileID: 100100000, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
 --- !u!4 &1227674705 stripped
 Transform:
@@ -91236,13 +91503,59 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 135904, guid: c3f8f1a1e2a428a4caaa99166d9b94fe, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1264259727}
+    - targetCorrespondingSourceObject: {fileID: 135904, guid: c3f8f1a1e2a428a4caaa99166d9b94fe, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1264259726}
   m_SourcePrefab: {fileID: 100100000, guid: c3f8f1a1e2a428a4caaa99166d9b94fe, type: 3}
 --- !u!4 &1264259723 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 424780, guid: c3f8f1a1e2a428a4caaa99166d9b94fe, type: 3}
   m_PrefabInstance: {fileID: 1264259722}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1264259726
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 679137309}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 621ef574a02fb44798f512611d648c1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Grass_Sound_Noise:
+    Guid:
+      Data1: 1245546027
+      Data2: 1228064925
+      Data3: -917752390
+      Data4: 1580258992
+    Path: event:/JRE-Events/Other sounds/Grass sounds
+--- !u!135 &1264259727
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 679137309}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5
+  m_Center: {x: 9.858894e-15, y: 1.8776805, z: -0.000009536743}
 --- !u!1001 &1264436887
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -97795,6 +98108,51 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 496532, guid: 1b3885406e53cdf4d8fce05166e0899d, type: 3}
   m_PrefabInstance: {fileID: 1359779374}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1360964509 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 147186, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
+  m_PrefabInstance: {fileID: 1010750967}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1360964512
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1360964509}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 621ef574a02fb44798f512611d648c1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Grass_Sound_Noise:
+    Guid:
+      Data1: 1245546027
+      Data2: 1228064925
+      Data3: -917752390
+      Data4: 1580258992
+    Path: event:/JRE-Events/Other sounds/Grass sounds
+--- !u!135 &1360964513
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1360964509}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 2
+  m_Center: {x: 0.0000009536748, y: 2.1723325, z: 0.00001907349}
 --- !u!4 &1361940009 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 481360, guid: 8ffef2fef90a42b4bab49414163462f1, type: 3}
@@ -99314,16 +99672,66 @@ PrefabInstance:
       propertyPath: m_LocalRotation.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2396506, guid: 4fea5a90bb0cca941a178051e6ea4b54, type: 3}
+      propertyPath: m_DynamicOccludee
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 158746, guid: 4fea5a90bb0cca941a178051e6ea4b54, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1377620016}
+    - targetCorrespondingSourceObject: {fileID: 158746, guid: 4fea5a90bb0cca941a178051e6ea4b54, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1377620015}
   m_SourcePrefab: {fileID: 100100000, guid: 4fea5a90bb0cca941a178051e6ea4b54, type: 3}
 --- !u!4 &1377620014 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 425318, guid: 4fea5a90bb0cca941a178051e6ea4b54, type: 3}
   m_PrefabInstance: {fileID: 1377620013}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1377620015
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1171188789}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 621ef574a02fb44798f512611d648c1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Grass_Sound_Noise:
+    Guid:
+      Data1: 1245546027
+      Data2: 1228064925
+      Data3: -917752390
+      Data4: 1580258992
+    Path: event:/JRE-Events/Other sounds/Grass sounds
+--- !u!135 &1377620016
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1171188789}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5
+  m_Center: {x: -0.0000141859055, y: 1.8776807, z: 0.000022888187}
 --- !u!1001 &1378320571
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -118695,13 +119103,59 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 158746, guid: 4fea5a90bb0cca941a178051e6ea4b54, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1613916086}
+    - targetCorrespondingSourceObject: {fileID: 158746, guid: 4fea5a90bb0cca941a178051e6ea4b54, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1613916085}
   m_SourcePrefab: {fileID: 100100000, guid: 4fea5a90bb0cca941a178051e6ea4b54, type: 3}
 --- !u!4 &1613916082 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 425318, guid: 4fea5a90bb0cca941a178051e6ea4b54, type: 3}
   m_PrefabInstance: {fileID: 1613916081}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1613916085
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 230592053}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 621ef574a02fb44798f512611d648c1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Grass_Sound_Noise:
+    Guid:
+      Data1: 1245546027
+      Data2: 1228064925
+      Data3: -917752390
+      Data4: 1580258992
+    Path: event:/JRE-Events/Other sounds/Grass sounds
+--- !u!135 &1613916086
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 230592053}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5
+  m_Center: {x: -0.000016212463, y: 1.8776791, z: 0.000029563904}
 --- !u!1001 &1615768382
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -122761,6 +123215,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 463856, guid: 8fb1086169e55fd44b625b6cbb4374cb, type: 3}
   m_PrefabInstance: {fileID: 1670394906}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1670982559 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 158746, guid: 4fea5a90bb0cca941a178051e6ea4b54, type: 3}
+  m_PrefabInstance: {fileID: 2002632328}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1671299273
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -124670,6 +125129,11 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 461992, guid: 6ace688fef2f41d43a4e8eeab19c9523, type: 3}
   m_PrefabInstance: {fileID: 1696706420}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1696718715 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 158746, guid: 4fea5a90bb0cca941a178051e6ea4b54, type: 3}
+  m_PrefabInstance: {fileID: 1824152623}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1697195292
 PrefabInstance:
@@ -131108,7 +131572,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1473767172460428, guid: b8f15482c1461834ba4940cda5faeda2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1067063850}
+    - targetCorrespondingSourceObject: {fileID: 1473767172460428, guid: b8f15482c1461834ba4940cda5faeda2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1067063849}
   m_SourcePrefab: {fileID: 100100000, guid: b8f15482c1461834ba4940cda5faeda2, type: 3}
 --- !u!1001 &1791580745
 PrefabInstance:
@@ -132250,13 +132720,59 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 147186, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1817207244}
+    - targetCorrespondingSourceObject: {fileID: 147186, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1817207243}
   m_SourcePrefab: {fileID: 100100000, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
 --- !u!4 &1817207240 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 479378, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
   m_PrefabInstance: {fileID: 1817207239}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1817207243
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1212113876}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 621ef574a02fb44798f512611d648c1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Grass_Sound_Noise:
+    Guid:
+      Data1: 1245546027
+      Data2: 1228064925
+      Data3: -917752390
+      Data4: 1580258992
+    Path: event:/JRE-Events/Other sounds/Grass sounds
+--- !u!135 &1817207244
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1212113876}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 2
+  m_Center: {x: 0.000004768372, y: 2.1723323, z: 0.0000114440945}
 --- !u!1001 &1818017210
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -132984,13 +133500,59 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 158746, guid: 4fea5a90bb0cca941a178051e6ea4b54, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1824152628}
+    - targetCorrespondingSourceObject: {fileID: 158746, guid: 4fea5a90bb0cca941a178051e6ea4b54, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1824152627}
   m_SourcePrefab: {fileID: 100100000, guid: 4fea5a90bb0cca941a178051e6ea4b54, type: 3}
 --- !u!4 &1824152624 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 425318, guid: 4fea5a90bb0cca941a178051e6ea4b54, type: 3}
   m_PrefabInstance: {fileID: 1824152623}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1824152627
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1696718715}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 621ef574a02fb44798f512611d648c1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Grass_Sound_Noise:
+    Guid:
+      Data1: 1245546027
+      Data2: 1228064925
+      Data3: -917752390
+      Data4: 1580258992
+    Path: event:/JRE-Events/Other sounds/Grass sounds
+--- !u!135 &1824152628
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1696718715}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5
+  m_Center: {x: -0.0000009536743, y: 1.8776801, z: 0.000011444092}
 --- !u!1001 &1824444401
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -138200,13 +138762,59 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 135904, guid: c3f8f1a1e2a428a4caaa99166d9b94fe, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1900659552}
+    - targetCorrespondingSourceObject: {fileID: 135904, guid: c3f8f1a1e2a428a4caaa99166d9b94fe, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1900659551}
   m_SourcePrefab: {fileID: 100100000, guid: c3f8f1a1e2a428a4caaa99166d9b94fe, type: 3}
 --- !u!4 &1900659548 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 424780, guid: c3f8f1a1e2a428a4caaa99166d9b94fe, type: 3}
   m_PrefabInstance: {fileID: 1900659547}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1900659551
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 865807477}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 621ef574a02fb44798f512611d648c1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Grass_Sound_Noise:
+    Guid:
+      Data1: 1245546027
+      Data2: 1228064925
+      Data3: -917752390
+      Data4: 1580258992
+    Path: event:/JRE-Events/Other sounds/Grass sounds
+--- !u!135 &1900659552
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 865807477}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5
+  m_Center: {x: 1.1070666e-14, y: 1.8776805, z: -0.000020980835}
 --- !u!1001 &1901921282
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -146709,13 +147317,59 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 158746, guid: 4fea5a90bb0cca941a178051e6ea4b54, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2002632333}
+    - targetCorrespondingSourceObject: {fileID: 158746, guid: 4fea5a90bb0cca941a178051e6ea4b54, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2002632332}
   m_SourcePrefab: {fileID: 100100000, guid: 4fea5a90bb0cca941a178051e6ea4b54, type: 3}
 --- !u!4 &2002632329 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 425318, guid: 4fea5a90bb0cca941a178051e6ea4b54, type: 3}
   m_PrefabInstance: {fileID: 2002632328}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &2002632332
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1670982559}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 621ef574a02fb44798f512611d648c1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Grass_Sound_Noise:
+    Guid:
+      Data1: 1245546027
+      Data2: 1228064925
+      Data3: -917752390
+      Data4: 1580258992
+    Path: event:/JRE-Events/Other sounds/Grass sounds
+--- !u!135 &2002632333
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1670982559}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5
+  m_Center: {x: 0.000020961144, y: 1.8776753, z: 0.00001528455}
 --- !u!1 &2007770929 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 133108, guid: 5c6271bf41944f94eab970950c2036a8, type: 3}
@@ -150898,13 +151552,59 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 147186, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2061452168}
+    - targetCorrespondingSourceObject: {fileID: 147186, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2061452167}
   m_SourcePrefab: {fileID: 100100000, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
 --- !u!4 &2061452164 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 479378, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
   m_PrefabInstance: {fileID: 2061452163}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &2061452167
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 980574230}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 621ef574a02fb44798f512611d648c1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Grass_Sound_Noise:
+    Guid:
+      Data1: 1245546027
+      Data2: 1228064925
+      Data3: -917752390
+      Data4: 1580258992
+    Path: event:/JRE-Events/Other sounds/Grass sounds
+--- !u!135 &2061452168
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 980574230}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 2
+  m_Center: {x: 0.000008583069, y: 2.17233, z: 0.000005722046}
 --- !u!4 &2061755321 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 448550, guid: e2d0fbabd8eba404cb9b00cdfde098ce, type: 3}
@@ -155305,6 +156005,51 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 414070, guid: beba9d81b4a57ba4ba6efd32c5f3e818, type: 3}
   m_PrefabInstance: {fileID: 2139049382}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2141391626 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 147186, guid: c82b63a254bfc9e40bcf435672db5919, type: 3}
+  m_PrefabInstance: {fileID: 1227674704}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2141391629
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2141391626}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 621ef574a02fb44798f512611d648c1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Grass_Sound_Noise:
+    Guid:
+      Data1: 1245546027
+      Data2: 1228064925
+      Data3: -917752390
+      Data4: 1580258992
+    Path: event:/JRE-Events/Other sounds/Grass sounds
+--- !u!135 &2141391630
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2141391626}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 2
+  m_Center: {x: -0.00000667572, y: 2.1723313, z: 0.000007629394}
 --- !u!1001 &2142974109
 PrefabInstance:
   m_ObjectHideFlags: 0

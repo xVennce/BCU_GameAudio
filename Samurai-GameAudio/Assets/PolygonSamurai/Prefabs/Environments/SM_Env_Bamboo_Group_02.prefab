@@ -11,8 +11,8 @@ GameObject:
   - component: {fileID: 424780}
   - component: {fileID: 3318888}
   - component: {fileID: 2305000}
-  - component: {fileID: 4783064758439529528}
-  - component: {fileID: 825220092773397371}
+  - component: {fileID: 7150677281727785314}
+  - component: {fileID: 2012223072881089358}
   m_Layer: 0
   m_Name: SM_Env_Bamboo_Group_02
   m_TagString: Untagged
@@ -88,8 +88,8 @@ MeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &4783064758439529528
-BoxCollider:
+--- !u!135 &7150677281727785314
+SphereCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -107,9 +107,9 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1.8099222, y: 3.7553616, z: 2.3995051}
-  m_Center: {x: -0.16887939, y: 1.8776805, z: -0.0854187}
---- !u!114 &825220092773397371
+  m_Radius: 1
+  m_Center: {x: 0, y: 1.8776805, z: -0.0000019073486}
+--- !u!114 &2012223072881089358
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -118,18 +118,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 135904}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 73cccdfda0b02234ca378b3c4617d7ea, type: 3}
+  m_Script: {fileID: 11500000, guid: 621ef574a02fb44798f512611d648c1f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  player: {fileID: 0}
-  isInGrass: 0
-  movementThreshold: 0.1
-  grassSoundTimer: 0
-  grassSoundInterval: 0.5
-  GrassFootStepEvent:
+  Grass_Sound_Noise:
     Guid:
-      Data1: 1674028181
-      Data2: 1122480426
-      Data3: 829662386
-      Data4: -865559222
-    Path: event:/VEB-Events/LongGrassSounds/LongGrass
+      Data1: 1245546027
+      Data2: 1228064925
+      Data3: -917752390
+      Data4: 1580258992
+    Path: event:/JRE-Events/Other sounds/Grass sounds
