@@ -48243,6 +48243,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1483508085}
     m_Modifications:
+    - target: {fileID: 197862, guid: 52be1bc5c78b5724f8ce76dcb760adb6, type: 3}
+      propertyPath: m_TagString
+      value: Cobblestone
+      objectReference: {fileID: 0}
     - target: {fileID: 437712, guid: 52be1bc5c78b5724f8ce76dcb760adb6, type: 3}
       propertyPath: m_RootOrder
       value: 169
