@@ -98,7 +98,7 @@
 			<value>84.951916666666662</value>
 		</property>
 		<relationship name="audioFile">
-			<destination>{471c6a67-3faf-46da-a459-34a8ea976c25}</destination>
+			<destination>{5b93938c-c3a2-4f71-a2d9-98b24c213a70}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{88567710-8fdd-45aa-8026-daa205f29866}">
