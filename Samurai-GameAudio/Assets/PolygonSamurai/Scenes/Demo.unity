@@ -15929,6 +15929,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1836623140752036, guid: 4305593c5d328c54daf646cc25236c5f, type: 3}
       insertIndex: -1
       addedObject: {fileID: 219262192}
+    - targetCorrespondingSourceObject: {fileID: 1836623140752036, guid: 4305593c5d328c54daf646cc25236c5f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 219262195}
+    - targetCorrespondingSourceObject: {fileID: 1836623140752036, guid: 4305593c5d328c54daf646cc25236c5f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 219262194}
   m_SourcePrefab: {fileID: 100100000, guid: 4305593c5d328c54daf646cc25236c5f, type: 3}
 --- !u!1 &219262190 stripped
 GameObject:
@@ -15958,6 +15964,58 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4132723445602580, guid: 4305593c5d328c54daf646cc25236c5f, type: 3}
   m_PrefabInstance: {fileID: 219262189}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &219262194
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 219262190}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 1390506799
+      Data2: 1120977978
+      Data3: -572134508
+      Data4: 1905581254
+    Path: event:/JEH-Events/red samurai near pagoda
+  Event: 
+  EventPlayTrigger: 3
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
+--- !u!135 &219262195
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 219262190}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 3
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1001 &219420883
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -73340,6 +73398,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 187164, guid: 278fbc8682262ca4fa2ece1a816e7f66, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1006656643}
+    - targetCorrespondingSourceObject: {fileID: 187164, guid: 278fbc8682262ca4fa2ece1a816e7f66, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1006656646}
+    - targetCorrespondingSourceObject: {fileID: 187164, guid: 278fbc8682262ca4fa2ece1a816e7f66, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1006656645}
   m_SourcePrefab: {fileID: 100100000, guid: 278fbc8682262ca4fa2ece1a816e7f66, type: 3}
 --- !u!1 &1006656641 stripped
 GameObject:
@@ -73369,6 +73433,58 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 420334, guid: 278fbc8682262ca4fa2ece1a816e7f66, type: 3}
   m_PrefabInstance: {fileID: 1006656640}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1006656645
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1006656641}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -1578639558
+      Data2: 1267440915
+      Data3: 1066530738
+      Data4: -200246095
+    Path: event:/JEH-Events/red samurai under tent near tunnel
+  Event: 
+  EventPlayTrigger: 3
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
+--- !u!135 &1006656646
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1006656641}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 4
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!4 &1006726045 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 496288, guid: e7b4dccb938d3a445bfc764b94a93230, type: 3}
@@ -93313,7 +93429,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 187164, guid: 278fbc8682262ca4fa2ece1a816e7f66, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2078264504}
+    - targetCorrespondingSourceObject: {fileID: 187164, guid: 278fbc8682262ca4fa2ece1a816e7f66, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2078264503}
   m_SourcePrefab: {fileID: 100100000, guid: 278fbc8682262ca4fa2ece1a816e7f66, type: 3}
 --- !u!1001 &1304764598
 PrefabInstance:
@@ -107699,6 +107821,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1307238629938168, guid: 4e75ae9099e9df246a58c6fd3c7a54f2, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1720435574}
+    - targetCorrespondingSourceObject: {fileID: 1307238629938168, guid: 4e75ae9099e9df246a58c6fd3c7a54f2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1720435578}
+    - targetCorrespondingSourceObject: {fileID: 1307238629938168, guid: 4e75ae9099e9df246a58c6fd3c7a54f2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1720435577}
   m_SourcePrefab: {fileID: 100100000, guid: 4e75ae9099e9df246a58c6fd3c7a54f2, type: 3}
 --- !u!1001 &1483605560
 PrefabInstance:
@@ -108641,6 +108769,63 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 452314, guid: 270471e1edb500e4f99877d8ea3e5279, type: 3}
   m_PrefabInstance: {fileID: 1497407504}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1497806165 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1473767172460428, guid: b8f15482c1461834ba4940cda5faeda2, type: 3}
+  m_PrefabInstance: {fileID: 2022298086}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1497806167
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1497806165}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 161681441
+      Data2: 1236663871
+      Data3: 1116948641
+      Data4: -674181272
+    Path: event:/JEH-Events/grunt yellow samurai near fire
+  Event: 
+  EventPlayTrigger: 3
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
+--- !u!135 &1497806168
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1497806165}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 2
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &1497918235
 GameObject:
   m_ObjectHideFlags: 0
@@ -111231,6 +111416,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1088705509874952, guid: 0d96460c76ed55f43bc83fbf37696d65, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1528210199}
+    - targetCorrespondingSourceObject: {fileID: 1088705509874952, guid: 0d96460c76ed55f43bc83fbf37696d65, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1528210202}
+    - targetCorrespondingSourceObject: {fileID: 1088705509874952, guid: 0d96460c76ed55f43bc83fbf37696d65, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1528210201}
   m_SourcePrefab: {fileID: 100100000, guid: 0d96460c76ed55f43bc83fbf37696d65, type: 3}
 --- !u!1 &1528210197 stripped
 GameObject:
@@ -111260,6 +111451,58 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4980571633433820, guid: 0d96460c76ed55f43bc83fbf37696d65, type: 3}
   m_PrefabInstance: {fileID: 1528210196}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1528210201
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1528210197}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 9538458
+      Data2: 1239392384
+      Data3: 1603898757
+      Data4: 16117286
+    Path: event:/JEH-Events/samurai by big building at top of hill
+  Event: 
+  EventPlayTrigger: 3
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
+--- !u!135 &1528210202
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1528210197}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 2
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1001 &1528949623
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -125237,6 +125480,58 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4941332205605946, guid: 4e75ae9099e9df246a58c6fd3c7a54f2, type: 3}
   m_PrefabInstance: {fileID: 1483541063}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1720435577
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1720435573}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 925356777
+      Data2: 1231372548
+      Data3: -1034663010
+      Data4: -837666808
+    Path: event:/JEH-Events/woman tending garden thru tunnel
+  Event: 
+  EventPlayTrigger: 3
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
+--- !u!135 &1720435578
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1720435573}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 5.2
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1001 &1721618578
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -138581,6 +138876,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1473767172460428, guid: b8f15482c1461834ba4940cda5faeda2, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1931562289}
+    - targetCorrespondingSourceObject: {fileID: 1473767172460428, guid: b8f15482c1461834ba4940cda5faeda2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1931562292}
+    - targetCorrespondingSourceObject: {fileID: 1473767172460428, guid: b8f15482c1461834ba4940cda5faeda2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1931562291}
   m_SourcePrefab: {fileID: 100100000, guid: b8f15482c1461834ba4940cda5faeda2, type: 3}
 --- !u!1 &1931562287 stripped
 GameObject:
@@ -138610,6 +138911,58 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4044178915669558, guid: b8f15482c1461834ba4940cda5faeda2, type: 3}
   m_PrefabInstance: {fileID: 1931562286}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1931562291
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1931562287}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -1961605151
+      Data2: 1201739958
+      Data3: -2027347529
+      Data4: 461088451
+    Path: event:/JEH-Events/yellow samurai near pagoda
+  Event: 
+  EventPlayTrigger: 3
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
+--- !u!135 &1931562292
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1931562287}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 3
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1001 &1932420605
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -146330,7 +146683,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1473767172460428, guid: b8f15482c1461834ba4940cda5faeda2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1497806168}
+    - targetCorrespondingSourceObject: {fileID: 1473767172460428, guid: b8f15482c1461834ba4940cda5faeda2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1497806167}
   m_SourcePrefab: {fileID: 100100000, guid: b8f15482c1461834ba4940cda5faeda2, type: 3}
 --- !u!1001 &2022516535
 PrefabInstance:
@@ -150134,6 +150493,63 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 424326, guid: 22a32bb88c376c944a7ed8e1b3e31c2d, type: 3}
   m_PrefabInstance: {fileID: 2076736729}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2078264501 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 187164, guid: 278fbc8682262ca4fa2ece1a816e7f66, type: 3}
+  m_PrefabInstance: {fileID: 1304315165}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2078264503
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2078264501}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 772178846
+      Data2: 1250098448
+      Data3: 1546753411
+      Data4: 1118086746
+    Path: event:/JEH-Events/samurai by shop
+  Event: 
+  EventPlayTrigger: 3
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
+--- !u!135 &2078264504
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2078264501}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 3
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1001 &2080240126
 PrefabInstance:
   m_ObjectHideFlags: 0
