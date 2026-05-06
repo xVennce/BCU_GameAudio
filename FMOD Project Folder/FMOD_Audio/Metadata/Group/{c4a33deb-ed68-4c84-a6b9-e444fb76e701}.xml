@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="MixerGroup" id="{c4a33deb-ed68-4c84-a6b9-e444fb76e701}">
+		<property name="name">
+			<value>VEB-Muffled</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{e03088a6-8eba-4920-afac-503f1eff1843}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{9837ebd1-6bc2-4b63-a20c-c71bc1c6af7d}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{a08fbebd-e084-4c66-9dd9-90f86e14fb96}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{e03088a6-8eba-4920-afac-503f1eff1843}">
+		<relationship name="effects">
+			<destination>{64c27a50-2d3b-46cb-99de-b95b6e7d32fd}</destination>
+			<destination>{4b98d6e4-9656-421c-83eb-e321b60d5bd5}</destination>
+			<destination>{dbea0cd3-4e82-4c91-bdf9-b9862573e171}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{9837ebd1-6bc2-4b63-a20c-c71bc1c6af7d}" />
+	<object class="MixerBusFader" id="{64c27a50-2d3b-46cb-99de-b95b6e7d32fd}" />
+	<object class="MultibandEqEffect" id="{4b98d6e4-9656-421c-83eb-e321b60d5bd5}">
+		<property name="filterTypeB">
+			<value>9</value>
+		</property>
+		<property name="filterTypeC">
+			<value>9</value>
+		</property>
+		<property name="filterTypeD">
+			<value>9</value>
+		</property>
+		<property name="frequencyA">
+			<value>22000</value>
+		</property>
+	</object>
+	<object class="SFXReverbEffect" id="{dbea0cd3-4e82-4c91-bdf9-b9862573e171}">
+		<property name="HFDecayRatio">
+			<value>10</value>
+		</property>
+		<property name="density">
+			<value>22.5</value>
+		</property>
+		<property name="lowShelfGain">
+			<value>-36</value>
+		</property>
+		<property name="wetLevel">
+			<value>-80</value>
+		</property>
+	</object>
+</objects>

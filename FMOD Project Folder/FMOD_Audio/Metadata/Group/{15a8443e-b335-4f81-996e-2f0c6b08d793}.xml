@@ -27,6 +27,15 @@
 	<object class="MixerBusPanner" id="{cb44b964-8380-40e6-9f3a-ef1d21de9efd}" />
 	<object class="MixerBusFader" id="{46f499c5-bc03-4418-9d82-b30b8a618bb7}" />
 	<object class="MultibandEqEffect" id="{b591b906-c256-4c30-84f9-e606c072b800}">
+		<property name="filterTypeB">
+			<value>9</value>
+		</property>
+		<property name="filterTypeC">
+			<value>9</value>
+		</property>
+		<property name="filterTypeD">
+			<value>9</value>
+		</property>
 		<property name="frequencyA">
 			<value>22000</value>
 		</property>
