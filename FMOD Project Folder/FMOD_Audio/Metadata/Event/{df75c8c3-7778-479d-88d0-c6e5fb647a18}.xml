@@ -98,7 +98,7 @@
 	</object>
 	<object class="EventMixerGroup" id="{b188309d-c746-4522-8351-7539e0a5049c}">
 		<property name="volume">
-			<value>8</value>
+			<value>-4</value>
 		</property>
 		<property name="name">
 			<value>Complete</value>
@@ -115,7 +115,8 @@
 	</object>
 	<object class="MixerBusEffectChain" id="{1048ccbe-5595-42bf-bf64-5876e1703eaa}">
 		<relationship name="effects">
-			<destination>{68176301-4100-4316-81dc-41c81db9f13e}</destination>
+			<destination>{71ee2460-72e9-4c7b-9814-f2536bb22fe3}</destination>
+			<destination>{db914470-ffe0-4e10-aaa4-892c90541d25}</destination>
 			<destination>{84e22c05-aeec-4fec-9234-742a06894bc3}</destination>
 		</relationship>
 	</object>
@@ -124,26 +125,21 @@
 	<object class="MixerBusEffectChain" id="{a30cb4e1-8f15-4480-b4f2-76a334758e49}">
 		<relationship name="effects">
 			<destination>{004cc59f-5cfd-4d14-8ded-ebe272d760e4}</destination>
-			<destination>{f3a54bcc-26b0-4d86-ba03-8d6b8ef327c1}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{fdfdfe61-da7d-4eaf-ac35-4f2a237bfd48}" />
-	<object class="SpatialiserEffect" id="{68176301-4100-4316-81dc-41c81db9f13e}">
-		<property name="distanceRolloffType">
-			<value>3</value>
+	<object class="SpatialiserEffect" id="{71ee2460-72e9-4c7b-9814-f2536bb22fe3}" />
+	<object class="ThreeEQEffect" id="{db914470-ffe0-4e10-aaa4-892c90541d25}">
+		<property name="lowGain">
+			<value>-11.5</value>
 		</property>
-		<property name="maximumDistance">
-			<value>8</value>
+		<property name="midGain">
+			<value>-8.5</value>
 		</property>
-		<property name="overrideRange">
-			<value>true</value>
+		<property name="highGain">
+			<value>-8</value>
 		</property>
 	</object>
 	<object class="MixerBusFader" id="{84e22c05-aeec-4fec-9234-742a06894bc3}" />
 	<object class="MixerBusFader" id="{004cc59f-5cfd-4d14-8ded-ebe272d760e4}" />
-	<object class="GainEffect" id="{f3a54bcc-26b0-4d86-ba03-8d6b8ef327c1}">
-		<property name="gain">
-			<value>10</value>
-		</property>
-	</object>
 </objects>

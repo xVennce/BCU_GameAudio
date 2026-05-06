@@ -127,6 +127,7 @@
 	</object>
 	<object class="MixerBusEffectChain" id="{2cf23afb-be31-4e03-822d-b6b9e2d9004b}">
 		<relationship name="effects">
+			<destination>{79b357d9-e2a2-48c2-86f3-27d51212284e}</destination>
 			<destination>{6f635296-587c-46b7-9148-6c0dfb2f8ce9}</destination>
 		</relationship>
 	</object>
@@ -154,6 +155,11 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{84f08a77-2807-43f7-ac93-ffb1c07490ae}" />
+	<object class="ThreeEQEffect" id="{79b357d9-e2a2-48c2-86f3-27d51212284e}">
+		<property name="highGain">
+			<value>-5.5</value>
+		</property>
+	</object>
 	<object class="MixerBusFader" id="{6f635296-587c-46b7-9148-6c0dfb2f8ce9}" />
 	<object class="AutomationPoint" id="{74e636a5-7720-4a5e-9e39-24d41943e283}">
 		<property name="position">
