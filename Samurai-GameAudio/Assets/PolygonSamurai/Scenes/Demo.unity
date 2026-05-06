@@ -27731,9 +27731,6 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 192602, guid: f613fa6361aad2d46bcd3644f1a9b0b6, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 380188999}
-    - targetCorrespondingSourceObject: {fileID: 192602, guid: f613fa6361aad2d46bcd3644f1a9b0b6, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 380188998}
   m_SourcePrefab: {fileID: 100100000, guid: f613fa6361aad2d46bcd3644f1a9b0b6, type: 3}
 --- !u!4 &380188994 stripped
@@ -27753,34 +27750,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c08c5090b799945f5a5981277cc3390c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Bridge_Soldier_Voiceline:
+  Bridge_Solider:
     Guid:
       Data1: 300908736
       Data2: 1262843312
       Data3: 2147088047
       Data4: -2057425649
     Path: event:/JRE-Events/Other dialogue/Bridge Soldier
---- !u!135 &380188999
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 154631386}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 5
-  m_Center: {x: 1.2671628, y: 0.5105226, z: 0.000076293945}
 --- !u!1001 &380917220
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -69428,6 +69404,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 496962, guid: bf927057f20014040b17e9dcc8dd8ecb, type: 3}
   m_PrefabInstance: {fileID: 941074208}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &941916809 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1473767172460428, guid: b8f15482c1461834ba4940cda5faeda2, type: 3}
+  m_PrefabInstance: {fileID: 1791486629}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &942271655
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -78021,6 +78002,46 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4044178915669558, guid: b8f15482c1461834ba4940cda5faeda2, type: 3}
   m_PrefabInstance: {fileID: 1791486629}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1067063849
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 941916809}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c08c5090b799945f5a5981277cc3390c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Bridge_Solider:
+    Guid:
+      Data1: -693999353
+      Data2: 1231631402
+      Data3: 1829773474
+      Data4: -542457646
+    Path: event:/JRE-Events/Other dialogue/Bridge Soldier
+--- !u!135 &1067063850
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 941916809}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 10
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1001 &1068024631
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -130450,7 +130471,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1473767172460428, guid: b8f15482c1461834ba4940cda5faeda2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1067063850}
+    - targetCorrespondingSourceObject: {fileID: 1473767172460428, guid: b8f15482c1461834ba4940cda5faeda2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1067063849}
   m_SourcePrefab: {fileID: 100100000, guid: b8f15482c1461834ba4940cda5faeda2, type: 3}
 --- !u!1001 &1791580745
 PrefabInstance:
