@@ -135241,6 +135241,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 469432, guid: 34a675b8d0a8d1942bf90a99edbc6178, type: 3}
   m_PrefabInstance: {fileID: 1853047531}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1853187507 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 180900, guid: 34eb8abfa715d5c49addc71b6079f6a8, type: 3}
+  m_PrefabInstance: {fileID: 1824444401}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1853427441
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -137782,6 +137787,7 @@ MonoBehaviour:
       Data3: -439955320
       Data4: 410674427
     Path: event:/NS-Events/Farmer (Dialogue)/Shopkeeper - Quest Complete
+  shopKeeper: {fileID: 1853187507}
 --- !u!1001 &1885336206
 PrefabInstance:
   m_ObjectHideFlags: 0

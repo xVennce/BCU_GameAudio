@@ -31,6 +31,8 @@ public class TheLeekQuest : MonoBehaviour
     private EventInstance DialogueInstanceComplete;
         [SerializeField] EventReference Dialogue2EventComplete;
     private EventInstance Dialogue2InstanceComplete;
+
+    [SerializeField] GameObject shopKeeper;
     // Start is called before the first frame update
     void Start()
     {
@@ -54,8 +56,8 @@ public class TheLeekQuest : MonoBehaviour
         MarketSellerStart();
         MarketSellerEnd();
 
-        DialogueInstanceComplete.set3DAttributes(RuntimeUtils.To3DAttributes(gameObject));
-        Dialogue2InstanceComplete.set3DAttributes(RuntimeUtils.To3DAttributes(gameObject));
+        DialogueInstanceComplete.set3DAttributes(RuntimeUtils.To3DAttributes(shopKeeper));
+        Dialogue2InstanceComplete.set3DAttributes(RuntimeUtils.To3DAttributes(shopKeeper));
     }
 
     void MarketSellerStart()
