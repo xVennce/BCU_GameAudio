@@ -104,7 +104,7 @@
 	</object>
 	<object class="EventMixerGroup" id="{9d39e5de-438c-4fb6-8406-10a379cceb3c}">
 		<property name="volume">
-			<value>2.5</value>
+			<value>5</value>
 		</property>
 		<property name="name">
 			<value>Samurai</value>
@@ -121,6 +121,7 @@
 	</object>
 	<object class="MixerBusEffectChain" id="{eec5cbb1-18ea-4bc8-bb95-be021b06d3da}">
 		<relationship name="effects">
+			<destination>{c3fd2f3c-b851-43bf-8d37-721273f95d20}</destination>
 			<destination>{8b065f6c-1c08-434d-920e-ec3728d53c98}</destination>
 			<destination>{2ebab0a2-4884-488b-9012-da039457bfd8}</destination>
 		</relationship>
@@ -133,10 +134,21 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{86affa4f-0514-4d9f-bbab-d9d316ec20f3}" />
+	<object class="ThreeEQEffect" id="{c3fd2f3c-b851-43bf-8d37-721273f95d20}">
+		<property name="lowGain">
+			<value>-8.5</value>
+		</property>
+		<property name="midGain">
+			<value>-6.5</value>
+		</property>
+		<property name="highGain">
+			<value>-2.5</value>
+		</property>
+	</object>
 	<object class="MixerBusFader" id="{8b065f6c-1c08-434d-920e-ec3728d53c98}" />
 	<object class="SpatialiserEffect" id="{2ebab0a2-4884-488b-9012-da039457bfd8}">
 		<property name="distanceRolloffType">
-			<value>2</value>
+			<value>3</value>
 		</property>
 		<property name="maximumDistance">
 			<value>15</value>
