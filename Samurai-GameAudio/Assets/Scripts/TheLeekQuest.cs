@@ -53,6 +53,9 @@ public class TheLeekQuest : MonoBehaviour
         LeekPickup();
         MarketSellerStart();
         MarketSellerEnd();
+
+        DialogueInstanceComplete.set3DAttributes(RuntimeUtils.To3DAttributes(gameObject));
+        Dialogue2InstanceComplete.set3DAttributes(RuntimeUtils.To3DAttributes(gameObject));
     }
 
     void MarketSellerStart()
