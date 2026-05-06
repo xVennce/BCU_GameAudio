@@ -98,7 +98,7 @@
 	</object>
 	<object class="EventMixerGroup" id="{b1253f4a-cc42-4203-b7aa-fb4c615a63cc}">
 		<property name="volume">
-			<value>8</value>
+			<value>-4</value>
 		</property>
 		<property name="name">
 			<value>Accept</value>
@@ -115,7 +115,8 @@
 	</object>
 	<object class="MixerBusEffectChain" id="{9f8fac10-470a-4fb6-9692-4bcb7e25ebc4}">
 		<relationship name="effects">
-			<destination>{3af17e26-0c84-4120-a018-fbbb031f49a8}</destination>
+			<destination>{3a5ca038-7393-45e9-9bac-69a47a3aa5ec}</destination>
+			<destination>{289caeca-0ca4-4aaf-a487-e1c93e1f6c66}</destination>
 			<destination>{ce5a2111-a53c-4612-ae39-eda1a06fc8d4}</destination>
 		</relationship>
 	</object>
@@ -128,9 +129,16 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{a63768e5-cd2b-49b3-9398-d6bfa0e843b1}" />
-	<object class="SpatialiserEffect" id="{3af17e26-0c84-4120-a018-fbbb031f49a8}">
-		<property name="distanceRolloffType">
-			<value>3</value>
+	<object class="SpatialiserEffect" id="{3a5ca038-7393-45e9-9bac-69a47a3aa5ec}" />
+	<object class="ThreeEQEffect" id="{289caeca-0ca4-4aaf-a487-e1c93e1f6c66}">
+		<property name="lowGain">
+			<value>-11.5</value>
+		</property>
+		<property name="midGain">
+			<value>-8.5</value>
+		</property>
+		<property name="highGain">
+			<value>-8</value>
 		</property>
 	</object>
 	<object class="MixerBusFader" id="{ce5a2111-a53c-4612-ae39-eda1a06fc8d4}" />

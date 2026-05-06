@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="EventFolder" id="{01dbd0a6-45ae-4a9a-8e8e-309dd8d1653d}">
+		<property name="name">
+			<value>Samurai (Dialogue) 2</value>
+		</property>
+		<relationship name="folder">
+			<destination>{f8700188-8c29-4905-8131-50c51aa8546c}</destination>
+		</relationship>
+	</object>
+</objects>
