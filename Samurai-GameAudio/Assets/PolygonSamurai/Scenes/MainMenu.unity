@@ -73170,7 +73170,7 @@ MonoBehaviour:
       Data2: 1126447860
       Data3: 95331256
       Data4: 1736498855
-    Path: event:/JRE-Events/Farmer 1
+    Path: event:/JRE-Events/Farmers/J Farmer
   Event: 
   EventPlayTrigger: 3
   EventStopTrigger: 4
@@ -110137,7 +110137,7 @@ MonoBehaviour:
       Data2: 1291708593
       Data3: 1144909450
       Data4: 1699226311
-    Path: event:/JRE-Events/Ninja Grunting
+    Path: event:/JRE-Events/Ninjas/Ninja Grunting
   Event: 
   EventPlayTrigger: 1
   EventStopTrigger: 0
@@ -141763,7 +141763,7 @@ MonoBehaviour:
       Data2: 1215688333
       Data3: 2111015574
       Data4: -1868231314
-    Path: event:/JRE-Events/Ninja Training
+    Path: event:/JRE-Events/Ninjas/Ninja Training
   Event: 
   EventPlayTrigger: 1
   EventStopTrigger: 0

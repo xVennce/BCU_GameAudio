@@ -16254,7 +16254,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 104679079}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
   m_Name: 
@@ -27925,10 +27925,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Bridge_Solider:
     Guid:
-      Data1: 300908736
-      Data2: 1262843312
-      Data3: 2147088047
-      Data4: -2057425649
+      Data1: -693999353
+      Data2: 1231631402
+      Data3: 1829773474
+      Data4: -542457646
     Path: event:/JRE-Events/Other dialogue/Bridge Soldier
 --- !u!1001 &380917220
 PrefabInstance:
@@ -114122,7 +114122,7 @@ MonoBehaviour:
       Data2: 1291708593
       Data3: 1144909450
       Data4: 1699226311
-    Path: event:/JRE-Events/Ninja Grunting
+    Path: event:/JRE-Events/Ninjas/Ninja Grunting
   Event: 
   EventPlayTrigger: 1
   EventStopTrigger: 0
@@ -117742,6 +117742,7 @@ GameObject:
   - component: {fileID: 1597739997}
   - component: {fileID: 1597739998}
   - component: {fileID: 1597740000}
+  - component: {fileID: 1597740001}
   - component: {fileID: 1597739999}
   m_Layer: 0
   m_Name: Player Detector
@@ -117818,6 +117819,27 @@ BoxCollider:
   m_Enabled: 1
   serializedVersion: 3
   m_Size: {x: 102.67962, y: 40, z: 97.902596}
+  m_Center: {x: -1.0109138, y: 0, z: -52.35079}
+--- !u!65 &1597740001
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1597739996}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 85.6, y: 40, z: 60.2}
   m_Center: {x: -1.0109138, y: 0, z: -52.35079}
 --- !u!1001 &1597929233
 PrefabInstance:
@@ -120128,7 +120150,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1415206199}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
   m_Name: 
@@ -137257,18 +137279,18 @@ MonoBehaviour:
     Path: event:/NS-Events/FX and UI/NS Samurai Sword Pickup
   questStartEvent:
     Guid:
-      Data1: -1372928863
-      Data2: 1274946504
-      Data3: 1251443585
-      Data4: 1114712542
-    Path: event:/NS-Events/FX and UI/NS Quest Accept
+      Data1: 1395379832
+      Data2: 1150991371
+      Data3: -1782014802
+      Data4: 111053912
+    Path: event:/NS-Events/FX and UI/NS Quest Accept 2
   questEndEvent:
     Guid:
-      Data1: 1088199656
-      Data2: 1137052614
-      Data3: 857576585
-      Data4: 93054701
-    Path: event:/NS-Events/FX and UI/NS Quest Complete
+      Data1: -532375851
+      Data2: 1116426355
+      Data3: -570411337
+      Data4: -107230508
+    Path: event:/NS-Events/FX and UI/NS Quest Complete 2
 --- !u!1001 &1880356381
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -145240,7 +145262,7 @@ MonoBehaviour:
       Data4: -432961277
     Path: event:/NS-Events/FX and UI/NS Veg Pickup
   Event: 
-  EventPlayTrigger: 1
+  EventPlayTrigger: 0
   EventStopTrigger: 0
   AllowFadeout: 1
   TriggerOnce: 0
@@ -147449,7 +147471,7 @@ MonoBehaviour:
       Data2: 1215688333
       Data3: 2111015574
       Data4: -1868231314
-    Path: event:/JRE-Events/Ninja Training
+    Path: event:/JRE-Events/Ninjas/Ninja Training
   Event: 
   EventPlayTrigger: 1
   EventStopTrigger: 0
@@ -151956,7 +151978,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2072079376}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
   m_Name: 
