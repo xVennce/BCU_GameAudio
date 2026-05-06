@@ -98,7 +98,7 @@
 	</object>
 	<object class="EventMixerGroup" id="{b1253f4a-cc42-4203-b7aa-fb4c615a63cc}">
 		<property name="volume">
-			<value>10</value>
+			<value>8</value>
 		</property>
 		<property name="name">
 			<value>Accept</value>
@@ -130,7 +130,7 @@
 	<object class="MixerBusPanner" id="{a63768e5-cd2b-49b3-9398-d6bfa0e843b1}" />
 	<object class="SpatialiserEffect" id="{3af17e26-0c84-4120-a018-fbbb031f49a8}">
 		<property name="distanceRolloffType">
-			<value>2</value>
+			<value>3</value>
 		</property>
 	</object>
 	<object class="MixerBusFader" id="{ce5a2111-a53c-4612-ae39-eda1a06fc8d4}" />
