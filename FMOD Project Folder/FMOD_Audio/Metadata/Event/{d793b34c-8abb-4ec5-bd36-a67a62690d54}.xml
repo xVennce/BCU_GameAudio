@@ -120,8 +120,11 @@
 	</object>
 	<object class="MixerBusPanner" id="{7fc03e0b-1b1c-4f04-86a0-128a1a82211b}" />
 	<object class="SingleSound" id="{296ad9b9-6abb-46b4-a9c0-68a2416e05d5}">
+		<property name="start">
+			<value>10</value>
+		</property>
 		<property name="length">
-			<value>50</value>
+			<value>40</value>
 		</property>
 		<property name="looping">
 			<value>true</value>
@@ -297,7 +300,7 @@
 	<object class="MixerBusFader" id="{6d7e742c-fb85-4eb1-93d5-ec4fcfa1d54e}" />
 	<object class="AutomationPoint" id="{680d8b6f-32d4-4b2c-96f8-8d6132c8daff}">
 		<property name="position">
-			<value>0</value>
+			<value>10</value>
 		</property>
 		<property name="value">
 			<value>0</value>
@@ -308,7 +311,7 @@
 	</object>
 	<object class="AutomationPoint" id="{16c1b47f-4b53-40a6-88f3-dbc6716f475d}">
 		<property name="position">
-			<value>9</value>
+			<value>25</value>
 		</property>
 		<property name="value">
 			<value>1</value>
