@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{902edc3e-b078-495d-a03c-1d9a8075dc57}">
+		<property name="name">
+			<value>EmperorVoicetype</value>
+		</property>
+		<relationship name="folder">
+			<destination>{c7fb8291-7815-4103-bfcf-29e58b935d14}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{2f65d683-8c21-456f-9ed0-4b70d418ef9c}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{2f65d683-8c21-456f-9ed0-4b70d418ef9c}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

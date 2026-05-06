@@ -75508,6 +75508,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 155190, guid: a3d63e24f853705488ac04e22173bc16, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1476907191}
+    - targetCorrespondingSourceObject: {fileID: 155190, guid: a3d63e24f853705488ac04e22173bc16, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1476907192}
+    - targetCorrespondingSourceObject: {fileID: 155190, guid: a3d63e24f853705488ac04e22173bc16, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1476907193}
   m_SourcePrefab: {fileID: 100100000, guid: a3d63e24f853705488ac04e22173bc16, type: 3}
 --- !u!1001 &1029019123
 PrefabInstance:
@@ -107481,6 +107487,53 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Animator: {fileID: 1476907190}
+--- !u!65 &1476907192
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1476907188}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 3.0431843, y: 2.4982567, z: 2.684429}
+  m_Center: {x: 0.11139272, y: 0.74912834, z: 0.8422181}
+--- !u!114 &1476907193
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1476907188}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 655d9773b0b104a5fbf5b145a869fd62, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  VoiceA:
+    Guid:
+      Data1: 1930700157
+      Data2: 1293149847
+      Data3: 1341406370
+      Data4: -303687701
+    Path: event:/STA/STA - Dialogue/STA - EmperorLine1
+  VoiceB:
+    Guid:
+      Data1: 2127949796
+      Data2: 1220694696
+      Data3: -1574864972
+      Data4: 2127736434
+    Path: event:/STA/STA - Dialogue/STA - EmperorLine2
 --- !u!1001 &1478277987
 PrefabInstance:
   m_ObjectHideFlags: 0
