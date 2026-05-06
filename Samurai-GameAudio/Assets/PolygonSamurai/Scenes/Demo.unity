@@ -5398,7 +5398,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 104350, guid: d87f80d13c8f1ac4e8d5a2a5f23d6df8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1490023788}
   m_SourcePrefab: {fileID: 100100000, guid: d87f80d13c8f1ac4e8d5a2a5f23d6df8, type: 3}
 --- !u!4 &82263642 stripped
 Transform:
@@ -6970,6 +6973,11 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 494518, guid: 5c21d3ac5e1ee174aa93596412fe09bd, type: 3}
   m_PrefabInstance: {fileID: 103901288}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &104679079 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 126092, guid: 6ace688fef2f41d43a4e8eeab19c9523, type: 3}
+  m_PrefabInstance: {fileID: 220972353}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &105185627
 PrefabInstance:
@@ -10620,6 +10628,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 452536, guid: bdba843079c59ec429328fed611dd78f, type: 3}
   m_PrefabInstance: {fileID: 149261734}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &149844470 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 185594, guid: f40a83cfa3c5d8c4d955d7e76fb0193e, type: 3}
+  m_PrefabInstance: {fileID: 260540359}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &149962739
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10792,6 +10805,11 @@ Canvas:
 Transform:
   m_CorrespondingSourceObject: {fileID: 404256, guid: 8c701e5c327022a4ebdc63a77af08f17, type: 3}
   m_PrefabInstance: {fileID: 382181369}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &154631386 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 192602, guid: f613fa6361aad2d46bcd3644f1a9b0b6, type: 3}
+  m_PrefabInstance: {fileID: 380188993}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &155603861
 PrefabInstance:
@@ -11252,6 +11270,46 @@ Animator:
   m_CorrespondingSourceObject: {fileID: 9536640, guid: 3644d4550a4567b4586e8f9659c351d6, type: 3}
   m_PrefabInstance: {fileID: 831230346}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &160868496
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 160868492}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2fb60f2fd20974b04a997739626e7d2f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Farmer_3_Voiceline:
+    Guid:
+      Data1: -1606053318
+      Data2: 1199791816
+      Data3: -467333977
+      Data4: -2086913921
+    Path: event:/JRE-Events/Farmers/WC Farmer
+--- !u!135 &160868497
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 160868492}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 2
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1001 &161023694
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -16108,13 +16166,47 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 126092, guid: 6ace688fef2f41d43a4e8eeab19c9523, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 220972359}
   m_SourcePrefab: {fileID: 100100000, guid: 6ace688fef2f41d43a4e8eeab19c9523, type: 3}
 --- !u!4 &220972354 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 461992, guid: 6ace688fef2f41d43a4e8eeab19c9523, type: 3}
   m_PrefabInstance: {fileID: 220972353}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &220972359
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 104679079}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 106558626
+      Data2: 1278592642
+      Data3: -1043290219
+      Data4: -1325937677
+    Path: event:/JEH-Events/wind1
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &221014203
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -18865,13 +18957,47 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 185594, guid: f40a83cfa3c5d8c4d955d7e76fb0193e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 260540364}
   m_SourcePrefab: {fileID: 100100000, guid: f40a83cfa3c5d8c4d955d7e76fb0193e, type: 3}
 --- !u!4 &260540360 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 464358, guid: f40a83cfa3c5d8c4d955d7e76fb0193e, type: 3}
   m_PrefabInstance: {fileID: 260540359}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &260540364
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 149844470}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 2085604504
+      Data2: 1199193214
+      Data3: 1716491161
+      Data4: 1370269360
+    Path: event:/JEH-Events/windtwooooo
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &263690346
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -18919,7 +19045,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 110288, guid: 5a4e7db6b5d138a48ac28d3c085acb34, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1835267244}
   m_SourcePrefab: {fileID: 100100000, guid: 5a4e7db6b5d138a48ac28d3c085acb34, type: 3}
 --- !u!4 &263690347 stripped
 Transform:
@@ -20111,6 +20240,9 @@ PrefabInstance:
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 197420, guid: 5372fde17819ad04b83f83d3d5140c4c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 281420702}
     - targetCorrespondingSourceObject: {fileID: 6182528322560897325, guid: 5372fde17819ad04b83f83d3d5140c4c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 281420700}
@@ -20148,6 +20280,42 @@ MonoBehaviour:
   m_LightCookieSize: {x: 1, y: 1}
   m_LightCookieOffset: {x: 0, y: 0}
   m_SoftShadowQuality: 0
+--- !u!1 &281420701 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 197420, guid: 5372fde17819ad04b83f83d3d5140c4c, type: 3}
+  m_PrefabInstance: {fileID: 281420697}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &281420702
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 281420701}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -783869370
+      Data2: 1078027509
+      Data3: 1874284455
+      Data4: 35753563
+    Path: event:/NS-Events/Atmos/NS Fire Crackle
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &281946670
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -22045,6 +22213,9 @@ PrefabInstance:
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 197420, guid: 5372fde17819ad04b83f83d3d5140c4c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 299558971}
     - targetCorrespondingSourceObject: {fileID: 6182528322560897325, guid: 5372fde17819ad04b83f83d3d5140c4c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 299558969}
@@ -22082,6 +22253,42 @@ MonoBehaviour:
   m_LightCookieSize: {x: 1, y: 1}
   m_LightCookieOffset: {x: 0, y: 0}
   m_SoftShadowQuality: 0
+--- !u!1 &299558970 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 197420, guid: 5372fde17819ad04b83f83d3d5140c4c, type: 3}
+  m_PrefabInstance: {fileID: 299558966}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &299558971
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 299558970}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -783869370
+      Data2: 1078027509
+      Data3: 1874284455
+      Data4: 35753563
+    Path: event:/NS-Events/Atmos/NS Fire Crackle
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &301722936
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -26442,7 +26649,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 104350, guid: d87f80d13c8f1ac4e8d5a2a5f23d6df8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1695074605}
   m_SourcePrefab: {fileID: 100100000, guid: d87f80d13c8f1ac4e8d5a2a5f23d6df8, type: 3}
 --- !u!4 &360600594 stripped
 Transform:
@@ -27518,13 +27728,59 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 192602, guid: f613fa6361aad2d46bcd3644f1a9b0b6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 380188999}
+    - targetCorrespondingSourceObject: {fileID: 192602, guid: f613fa6361aad2d46bcd3644f1a9b0b6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 380188998}
   m_SourcePrefab: {fileID: 100100000, guid: f613fa6361aad2d46bcd3644f1a9b0b6, type: 3}
 --- !u!4 &380188994 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 455646, guid: f613fa6361aad2d46bcd3644f1a9b0b6, type: 3}
   m_PrefabInstance: {fileID: 380188993}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &380188998
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 154631386}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c08c5090b799945f5a5981277cc3390c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Bridge_Soldier_Voiceline:
+    Guid:
+      Data1: 300908736
+      Data2: 1262843312
+      Data3: 2147088047
+      Data4: -2057425649
+    Path: event:/JRE-Events/Other dialogue/Bridge Soldier
+--- !u!135 &380188999
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 154631386}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 5
+  m_Center: {x: 1.2671628, y: 0.5105226, z: 0.000076293945}
 --- !u!1001 &380917220
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -29255,6 +29511,11 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 466650, guid: ce9e372b27f55164cb299747f469d6e5, type: 3}
   m_PrefabInstance: {fileID: 411089135}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &411219582 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 110288, guid: 5a4e7db6b5d138a48ac28d3c085acb34, type: 3}
+  m_PrefabInstance: {fileID: 482577563}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &411252410
 PrefabInstance:
@@ -33888,6 +34149,9 @@ PrefabInstance:
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 197420, guid: 5372fde17819ad04b83f83d3d5140c4c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 467126139}
     - targetCorrespondingSourceObject: {fileID: 6182528322560897325, guid: 5372fde17819ad04b83f83d3d5140c4c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 467126137}
@@ -33925,6 +34189,42 @@ MonoBehaviour:
   m_LightCookieSize: {x: 1, y: 1}
   m_LightCookieOffset: {x: 0, y: 0}
   m_SoftShadowQuality: 0
+--- !u!1 &467126138 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 197420, guid: 5372fde17819ad04b83f83d3d5140c4c, type: 3}
+  m_PrefabInstance: {fileID: 467126134}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &467126139
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 467126138}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -783869370
+      Data2: 1078027509
+      Data3: 1874284455
+      Data4: 35753563
+    Path: event:/NS-Events/Atmos/NS Fire Crackle
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &467257625
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -34737,29 +35037,9 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1580219531}
     m_Modifications:
-    - target: {fileID: 127968, guid: 7737647c22c1fc64a88d5cd030c352ce, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 149790, guid: 7737647c22c1fc64a88d5cd030c352ce, type: 3}
       propertyPath: m_Name
       value: ThirdPersonController
-      objectReference: {fileID: 0}
-    - target: {fileID: 149790, guid: 7737647c22c1fc64a88d5cd030c352ce, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 149790, guid: 7737647c22c1fc64a88d5cd030c352ce, type: 3}
-      propertyPath: m_TagString
-      value: Player
-      objectReference: {fileID: 0}
-    - target: {fileID: 152642, guid: 7737647c22c1fc64a88d5cd030c352ce, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 408730, guid: 7737647c22c1fc64a88d5cd030c352ce, type: 3}
-      propertyPath: m_RootOrder
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 408730, guid: 7737647c22c1fc64a88d5cd030c352ce, type: 3}
       propertyPath: m_LocalPosition.x
@@ -34801,14 +35081,30 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 9579096, guid: 7737647c22c1fc64a88d5cd030c352ce, type: 3}
-      propertyPath: m_Avatar
-      value: 
-      objectReference: {fileID: 9000000, guid: 1d561ab794bc05b44aa243d39691c790, type: 3}
     - target: {fileID: 11444856, guid: 7737647c22c1fc64a88d5cd030c352ce, type: 3}
       propertyPath: m_Cam
       value: 
       objectReference: {fileID: 656592858}
+    - target: {fileID: 6796265980278515709, guid: 7737647c22c1fc64a88d5cd030c352ce, type: 3}
+      propertyPath: drumLoopEvent.Path
+      value: event:/NS-Events/Score/Locked In Instrumental
+      objectReference: {fileID: 0}
+    - target: {fileID: 6796265980278515709, guid: 7737647c22c1fc64a88d5cd030c352ce, type: 3}
+      propertyPath: drumLoopEvent.Guid.Data1
+      value: 970167788
+      objectReference: {fileID: 0}
+    - target: {fileID: 6796265980278515709, guid: 7737647c22c1fc64a88d5cd030c352ce, type: 3}
+      propertyPath: drumLoopEvent.Guid.Data2
+      value: 1339678195
+      objectReference: {fileID: 0}
+    - target: {fileID: 6796265980278515709, guid: 7737647c22c1fc64a88d5cd030c352ce, type: 3}
+      propertyPath: drumLoopEvent.Guid.Data3
+      value: -1374451039
+      objectReference: {fileID: 0}
+    - target: {fileID: 6796265980278515709, guid: 7737647c22c1fc64a88d5cd030c352ce, type: 3}
+      propertyPath: drumLoopEvent.Guid.Data4
+      value: 2122073872
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -35385,13 +35681,47 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 110288, guid: 5a4e7db6b5d138a48ac28d3c085acb34, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 482577568}
   m_SourcePrefab: {fileID: 100100000, guid: 5a4e7db6b5d138a48ac28d3c085acb34, type: 3}
 --- !u!4 &482577564 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 486844, guid: 5a4e7db6b5d138a48ac28d3c085acb34, type: 3}
   m_PrefabInstance: {fileID: 482577563}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &482577568
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 411219582}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 2085604504
+      Data2: 1199193214
+      Data3: 1716491161
+      Data4: 1370269360
+    Path: event:/JEH-Events/windtwooooo
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &482596130
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -40376,7 +40706,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 190874, guid: a868a7c36da415147a7eaa14f3ba7577, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2099088048}
   m_SourcePrefab: {fileID: 100100000, guid: a868a7c36da415147a7eaa14f3ba7577, type: 3}
 --- !u!4 &555691013 stripped
 Transform:
@@ -40735,6 +41068,14 @@ PrefabInstance:
     - target: {fileID: 496532, guid: 1b3885406e53cdf4d8fce05166e0899d, type: 3}
       propertyPath: m_LocalRotation.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 64542865008824066, guid: 1b3885406e53cdf4d8fce05166e0899d, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 64542865008824066, guid: 1b3885406e53cdf4d8fce05166e0899d, type: 3}
+      propertyPath: m_ProvidesContacts
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -41830,6 +42171,11 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 457458, guid: 41c35096e0cbfb242a2303d967e4aa22, type: 3}
   m_PrefabInstance: {fileID: 573388390}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &574083565 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 104350, guid: d87f80d13c8f1ac4e8d5a2a5f23d6df8, type: 3}
+  m_PrefabInstance: {fileID: 1557462945}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &575645096
 PrefabInstance:
@@ -46963,7 +47309,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 159720, guid: 09e86f5d0f712444db69ad8fd8734751, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1088668141}
   m_SourcePrefab: {fileID: 100100000, guid: 09e86f5d0f712444db69ad8fd8734751, type: 3}
 --- !u!4 &636586736 stripped
 Transform:
@@ -48504,6 +48853,11 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 498830, guid: fb0fc269003af974a96c22123cc6bea7, type: 3}
   m_PrefabInstance: {fileID: 651977117}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &652740034 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 149808, guid: eee7d30a1967a4b4283d35b0dbddc6d0, type: 3}
+  m_PrefabInstance: {fileID: 950884291}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &654603221
 PrefabInstance:
@@ -53685,11 +54039,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 475626, guid: 1c089675afa304646b311cda8f1440c5, type: 3}
   m_PrefabInstance: {fileID: 721308322}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &721817840 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 149906, guid: 1b3885406e53cdf4d8fce05166e0899d, type: 3}
-  m_PrefabInstance: {fileID: 1018777269}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &722676082
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -53829,6 +54178,10 @@ PrefabInstance:
     - target: {fileID: 181978, guid: 099a5fe687af77045aae042cee368d9a, type: 3}
       propertyPath: m_Name
       value: SM_Env_Path_Straight_13
+      objectReference: {fileID: 0}
+    - target: {fileID: 181978, guid: 099a5fe687af77045aae042cee368d9a, type: 3}
+      propertyPath: m_TagString
+      value: Cobblestone
       objectReference: {fileID: 0}
     - target: {fileID: 474210, guid: 099a5fe687af77045aae042cee368d9a, type: 3}
       propertyPath: m_RootOrder
@@ -61909,7 +62262,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 450450, guid: 3644d4550a4567b4586e8f9659c351d6, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 60.23934
+      value: 59.91
       objectReference: {fileID: 0}
     - target: {fileID: 450450, guid: 3644d4550a4567b4586e8f9659c351d6, type: 3}
       propertyPath: m_LocalPosition.y
@@ -61917,7 +62270,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 450450, guid: 3644d4550a4567b4586e8f9659c351d6, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -19.599003
+      value: -17.76
       objectReference: {fileID: 0}
     - target: {fileID: 450450, guid: 3644d4550a4567b4586e8f9659c351d6, type: 3}
       propertyPath: m_LocalRotation.w
@@ -61958,6 +62311,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 158754, guid: 3644d4550a4567b4586e8f9659c351d6, type: 3}
       insertIndex: -1
       addedObject: {fileID: 160868494}
+    - targetCorrespondingSourceObject: {fileID: 158754, guid: 3644d4550a4567b4586e8f9659c351d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 160868497}
+    - targetCorrespondingSourceObject: {fileID: 158754, guid: 3644d4550a4567b4586e8f9659c351d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 160868496}
   m_SourcePrefab: {fileID: 100100000, guid: 3644d4550a4567b4586e8f9659c351d6, type: 3}
 --- !u!1001 &834172019
 PrefabInstance:
@@ -62272,6 +62631,11 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 494518, guid: 5c21d3ac5e1ee174aa93596412fe09bd, type: 3}
   m_PrefabInstance: {fileID: 838465273}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &838966010 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 104350, guid: d87f80d13c8f1ac4e8d5a2a5f23d6df8, type: 3}
+  m_PrefabInstance: {fileID: 1971142567}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &839225298
 PrefabInstance:
@@ -64409,7 +64773,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 131132, guid: 4b77a6cb1c8580346994640c3c000153, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2128495803}
   m_SourcePrefab: {fileID: 100100000, guid: 4b77a6cb1c8580346994640c3c000153, type: 3}
 --- !u!4 &879282353 stripped
 Transform:
@@ -64778,6 +65145,9 @@ PrefabInstance:
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 197420, guid: 5372fde17819ad04b83f83d3d5140c4c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 885298963}
     - targetCorrespondingSourceObject: {fileID: 6182528322560897325, guid: 5372fde17819ad04b83f83d3d5140c4c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 885298961}
@@ -64815,6 +65185,42 @@ MonoBehaviour:
   m_LightCookieSize: {x: 1, y: 1}
   m_LightCookieOffset: {x: 0, y: 0}
   m_SoftShadowQuality: 0
+--- !u!1 &885298962 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 197420, guid: 5372fde17819ad04b83f83d3d5140c4c, type: 3}
+  m_PrefabInstance: {fileID: 885298958}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &885298963
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 885298962}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -783869370
+      Data2: 1078027509
+      Data3: 1874284455
+      Data4: 35753563
+    Path: event:/NS-Events/Atmos/NS Fire Crackle
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &886542213
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -66397,13 +66803,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 198110, guid: 7e567bb72ad8f3c4e9be4ff55d23abb3, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1027647321}
-    - targetCorrespondingSourceObject: {fileID: 198110, guid: 7e567bb72ad8f3c4e9be4ff55d23abb3, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1027647322}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7e567bb72ad8f3c4e9be4ff55d23abb3, type: 3}
 --- !u!4 &908845334 stripped
 Transform:
@@ -69985,13 +70385,47 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 149808, guid: eee7d30a1967a4b4283d35b0dbddc6d0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 950884296}
   m_SourcePrefab: {fileID: 100100000, guid: eee7d30a1967a4b4283d35b0dbddc6d0, type: 3}
 --- !u!4 &950884292 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 436470, guid: eee7d30a1967a4b4283d35b0dbddc6d0, type: 3}
   m_PrefabInstance: {fileID: 950884291}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &950884296
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 652740034}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 106558626
+      Data2: 1278592642
+      Data3: -1043290219
+      Data4: -1325937677
+    Path: event:/JEH-Events/wind1
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &951248499
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -71199,7 +71633,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 132596, guid: c8d48f4ada079cc42a6c3a3102ceb41b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2071257290}
   m_SourcePrefab: {fileID: 100100000, guid: c8d48f4ada079cc42a6c3a3102ceb41b, type: 3}
 --- !u!4 &970701109 stripped
 Transform:
@@ -74404,7 +74841,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 64542865008824066, guid: 1b3885406e53cdf4d8fce05166e0899d, type: 3}
       propertyPath: m_IsTrigger
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 64542865008824066, guid: 1b3885406e53cdf4d8fce05166e0899d, type: 3}
       propertyPath: m_ProvidesContacts
@@ -74413,47 +74850,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 149906, guid: 1b3885406e53cdf4d8fce05166e0899d, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1018777274}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 1b3885406e53cdf4d8fce05166e0899d, type: 3}
 --- !u!4 &1018777270 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 496532, guid: 1b3885406e53cdf4d8fce05166e0899d, type: 3}
   m_PrefabInstance: {fileID: 1018777269}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1018777274
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 721817840}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  CollisionTag: Player
-  EventReference:
-    Guid:
-      Data1: 924787888
-      Data2: 1126447860
-      Data3: 95331256
-      Data4: 1736498855
-    Path: event:/JRE-Events/Farmer 1
-  Event: 
-  EventPlayTrigger: 3
-  EventStopTrigger: 4
-  AllowFadeout: 1
-  TriggerOnce: 0
-  Preload: 0
-  NonRigidbodyVelocity: 0
-  Params: []
-  OverrideAttenuation: 0
-  OverrideMinDistance: 1
-  OverrideMaxDistance: 20
 --- !u!1001 &1018939235
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -75042,54 +75445,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 469432, guid: 34a675b8d0a8d1942bf90a99edbc6178, type: 3}
   m_PrefabInstance: {fileID: 1027608975}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &1027647317 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 198110, guid: 7e567bb72ad8f3c4e9be4ff55d23abb3, type: 3}
-  m_PrefabInstance: {fileID: 908845333}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1027647321
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1027647317}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  CollisionTag: Player
-  EventReference:
-    Guid:
-      Data1: 998857741
-      Data2: 1127088459
-      Data3: -1194697812
-      Data4: -2145914836
-    Path: event:/JRE-Events/Farmer 2
-  Event: 
-  EventPlayTrigger: 3
-  EventStopTrigger: 0
-  AllowFadeout: 1
-  TriggerOnce: 0
-  Preload: 0
-  NonRigidbodyVelocity: 0
-  Params: []
-  OverrideAttenuation: 0
-  OverrideMinDistance: 1
-  OverrideMaxDistance: 20
---- !u!114 &1027647322
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1027647317}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56257b2ef594e45048dbb16ae077aa8c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1001 &1028885211
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -75379,7 +75734,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 176998, guid: e5e4bafcab767fc459df0280771e3a88, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2028231441}
   m_SourcePrefab: {fileID: 100100000, guid: e5e4bafcab767fc459df0280771e3a88, type: 3}
 --- !u!4 &1032834753 stripped
 Transform:
@@ -75697,7 +76055,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1763743438571810, guid: aec173cd5cb500548ad9d9b40112ad02, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1335769603}
   m_SourcePrefab: {fileID: 100100000, guid: aec173cd5cb500548ad9d9b40112ad02, type: 3}
 --- !u!1001 &1037998810
 PrefabInstance:
@@ -76468,7 +76829,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 459828, guid: 8dc40ac2b8803944d9baecc2a1849364, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 78.37846
+      value: 80.01
       objectReference: {fileID: 0}
     - target: {fileID: 459828, guid: 8dc40ac2b8803944d9baecc2a1849364, type: 3}
       propertyPath: m_LocalPosition.y
@@ -76476,7 +76837,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 459828, guid: 8dc40ac2b8803944d9baecc2a1849364, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 35.67286
+      value: 37.4
       objectReference: {fileID: 0}
     - target: {fileID: 459828, guid: 8dc40ac2b8803944d9baecc2a1849364, type: 3}
       propertyPath: m_LocalRotation.w
@@ -76513,7 +76874,16 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 198566, guid: 8dc40ac2b8803944d9baecc2a1849364, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1712048990}
+    - targetCorrespondingSourceObject: {fileID: 198566, guid: 8dc40ac2b8803944d9baecc2a1849364, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1712048988}
+    - targetCorrespondingSourceObject: {fileID: 198566, guid: 8dc40ac2b8803944d9baecc2a1849364, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1712048992}
   m_SourcePrefab: {fileID: 100100000, guid: 8dc40ac2b8803944d9baecc2a1849364, type: 3}
 --- !u!1001 &1048901454
 PrefabInstance:
@@ -79028,6 +79398,42 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 459104, guid: 59b8e56c411d498419db54e979d49875, type: 3}
   m_PrefabInstance: {fileID: 783908790}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1088668136 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 159720, guid: 09e86f5d0f712444db69ad8fd8734751, type: 3}
+  m_PrefabInstance: {fileID: 636586735}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1088668141
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1088668136}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 106558626
+      Data2: 1278592642
+      Data3: -1043290219
+      Data4: -1325937677
+    Path: event:/JEH-Events/wind1
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &1090831455
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -79159,11 +79565,11 @@ MonoBehaviour:
   CollisionTag: 
   EventReference:
     Guid:
-      Data1: -732398465
-      Data2: 1189571058
-      Data3: 1300138671
-      Data4: 1881360508
-    Path: event:/NS Lower-Village/NS Fire Atmos
+      Data1: -783869370
+      Data2: 1078027509
+      Data3: 1874284455
+      Data4: 35753563
+    Path: event:/NS-Events/Atmos/NS Fire Crackle
   Event: 
   EventPlayTrigger: 1
   EventStopTrigger: 0
@@ -79607,7 +80013,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 408244, guid: 9b07d3f75bc828a419183410854772fb, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -6.38
+      value: -6.4
       objectReference: {fileID: 0}
     - target: {fileID: 408244, guid: 9b07d3f75bc828a419183410854772fb, type: 3}
       propertyPath: m_LocalPosition.y
@@ -79615,7 +80021,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 408244, guid: 9b07d3f75bc828a419183410854772fb, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -16.92
+      value: -16.99
       objectReference: {fileID: 0}
     - target: {fileID: 408244, guid: 9b07d3f75bc828a419183410854772fb, type: 3}
       propertyPath: m_LocalRotation.w
@@ -80760,7 +81166,7 @@ SphereCollider:
     m_Bits: 0
   m_LayerOverridePriority: 0
   m_IsTrigger: 1
-  m_ProvidesContacts: 1
+  m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
   m_Radius: 4
@@ -80774,16 +81180,16 @@ MonoBehaviour:
   m_GameObject: {fileID: 1125534424}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a5cd75be3de654b4db4f0b619d74758e, type: 3}
+  m_Script: {fileID: 11500000, guid: a3f3a421bfc154f8ca1c31e8bb007c6e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Farmer_1_Voiceline:
+  Farmer_2_Voiceline:
     Guid:
-      Data1: 924787888
-      Data2: 1126447860
-      Data3: 95331256
-      Data4: 1736498855
-    Path: event:/JRE-Events/Farmers/J Farmer
+      Data1: 1707951087
+      Data2: 1235361113
+      Data3: -345015643
+      Data4: -120131681
+    Path: event:/JRE-Events/Farmers/CowB Farmer
 --- !u!1001 &1126287212
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -81367,6 +81773,14 @@ PrefabInstance:
       propertyPath: m_LocalRotation.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 64542865008824066, guid: 1b3885406e53cdf4d8fce05166e0899d, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 64542865008824066, guid: 1b3885406e53cdf4d8fce05166e0899d, type: 3}
+      propertyPath: m_ProvidesContacts
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -81916,6 +82330,9 @@ PrefabInstance:
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 197420, guid: 5372fde17819ad04b83f83d3d5140c4c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1134279886}
     - targetCorrespondingSourceObject: {fileID: 6182528322560897325, guid: 5372fde17819ad04b83f83d3d5140c4c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1134279884}
@@ -81953,6 +82370,42 @@ MonoBehaviour:
   m_LightCookieSize: {x: 1, y: 1}
   m_LightCookieOffset: {x: 0, y: 0}
   m_SoftShadowQuality: 0
+--- !u!1 &1134279885 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 197420, guid: 5372fde17819ad04b83f83d3d5140c4c, type: 3}
+  m_PrefabInstance: {fileID: 1134279881}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1134279886
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1134279885}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -783869370
+      Data2: 1078027509
+      Data3: 1874284455
+      Data4: 35753563
+    Path: event:/NS-Events/Atmos/NS Fire Crackle
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &1137293563
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -85276,6 +85729,11 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 457372, guid: df12a06ba20b4484d96f15fe0a7ff9e4, type: 3}
   m_PrefabInstance: {fileID: 1185606465}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1189026098 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1763743438571810, guid: aec173cd5cb500548ad9d9b40112ad02, type: 3}
+  m_PrefabInstance: {fileID: 1037562798}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1190166463
 PrefabInstance:
@@ -92111,6 +92569,9 @@ PrefabInstance:
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 197420, guid: 5372fde17819ad04b83f83d3d5140c4c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1289956786}
     - targetCorrespondingSourceObject: {fileID: 6182528322560897325, guid: 5372fde17819ad04b83f83d3d5140c4c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1289956784}
@@ -92148,6 +92609,42 @@ MonoBehaviour:
   m_LightCookieSize: {x: 1, y: 1}
   m_LightCookieOffset: {x: 0, y: 0}
   m_SoftShadowQuality: 0
+--- !u!1 &1289956785 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 197420, guid: 5372fde17819ad04b83f83d3d5140c4c, type: 3}
+  m_PrefabInstance: {fileID: 1289956781}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1289956786
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1289956785}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -783869370
+      Data2: 1078027509
+      Data3: 1874284455
+      Data4: 35753563
+    Path: event:/NS-Events/Atmos/NS Fire Crackle
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &1290799314
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -95151,6 +95648,37 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4366620407234734, guid: aec173cd5cb500548ad9d9b40112ad02, type: 3}
   m_PrefabInstance: {fileID: 1037562798}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1335769603
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1189026098}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -1641075084
+      Data2: 1295495107
+      Data3: 75797940
+      Data4: 2000553493
+    Path: event:/JEH-Events/snoring guy
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &1335936462
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -97442,7 +97970,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 496962, guid: bf927057f20014040b17e9dcc8dd8ecb, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -9.25
+      value: -9.2
       objectReference: {fileID: 0}
     - target: {fileID: 496962, guid: bf927057f20014040b17e9dcc8dd8ecb, type: 3}
       propertyPath: m_LocalPosition.y
@@ -97450,7 +97978,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 496962, guid: bf927057f20014040b17e9dcc8dd8ecb, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -62.943
+      value: -62.99
       objectReference: {fileID: 0}
     - target: {fileID: 496962, guid: bf927057f20014040b17e9dcc8dd8ecb, type: 3}
       propertyPath: m_LocalRotation.w
@@ -98309,6 +98837,9 @@ PrefabInstance:
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 197420, guid: 5372fde17819ad04b83f83d3d5140c4c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1375776017}
     - targetCorrespondingSourceObject: {fileID: 6182528322560897325, guid: 5372fde17819ad04b83f83d3d5140c4c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1375776015}
@@ -98346,6 +98877,42 @@ MonoBehaviour:
   m_LightCookieSize: {x: 1, y: 1}
   m_LightCookieOffset: {x: 0, y: 0}
   m_SoftShadowQuality: 0
+--- !u!1 &1375776016 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 197420, guid: 5372fde17819ad04b83f83d3d5140c4c, type: 3}
+  m_PrefabInstance: {fileID: 1375776012}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1375776017
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1375776016}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -783869370
+      Data2: 1078027509
+      Data3: 1874284455
+      Data4: 35753563
+    Path: event:/NS-Events/Atmos/NS Fire Crackle
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &1376368660
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -100250,11 +100817,11 @@ MonoBehaviour:
   CollisionTag: 
   EventReference:
     Guid:
-      Data1: -732398465
-      Data2: 1189571058
-      Data3: 1300138671
-      Data4: 1881360508
-    Path: event:/NS Lower-Village/NS Fire Atmos
+      Data1: -783869370
+      Data2: 1078027509
+      Data3: 1874284455
+      Data4: 35753563
+    Path: event:/NS-Events/Atmos/NS Fire Crackle
   Event: 
   EventPlayTrigger: 1
   EventStopTrigger: 0
@@ -101578,6 +102145,9 @@ PrefabInstance:
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 197420, guid: 5372fde17819ad04b83f83d3d5140c4c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1411497955}
     - targetCorrespondingSourceObject: {fileID: 6182528322560897325, guid: 5372fde17819ad04b83f83d3d5140c4c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1411497953}
@@ -101615,6 +102185,42 @@ MonoBehaviour:
   m_LightCookieSize: {x: 1, y: 1}
   m_LightCookieOffset: {x: 0, y: 0}
   m_SoftShadowQuality: 0
+--- !u!1 &1411497954 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 197420, guid: 5372fde17819ad04b83f83d3d5140c4c, type: 3}
+  m_PrefabInstance: {fileID: 1411497950}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1411497955
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1411497954}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -783869370
+      Data2: 1078027509
+      Data3: 1874284455
+      Data4: 35753563
+    Path: event:/NS-Events/Atmos/NS Fire Crackle
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &1412082827
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -101784,6 +102390,11 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 404256, guid: 8c701e5c327022a4ebdc63a77af08f17, type: 3}
   m_PrefabInstance: {fileID: 1413521788}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1415206199 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 126092, guid: 6ace688fef2f41d43a4e8eeab19c9523, type: 3}
+  m_PrefabInstance: {fileID: 1628756662}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1415849488
 PrefabInstance:
@@ -103722,6 +104333,46 @@ Animator:
   m_CorrespondingSourceObject: {fileID: 95627713623841662, guid: b4a5cf1272516ff4e8a48553e0e715f3, type: 3}
   m_PrefabInstance: {fileID: 2017607456}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1438106453
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1438106449}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7eca5385b4d2a4823880c2068e1c183f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Farmer_4_Voiceline:
+    Guid:
+      Data1: -1316884539
+      Data2: 1116105478
+      Data3: -1290618239
+      Data4: 1179717270
+    Path: event:/JRE-Events/Farmers/Chav Farmer
+--- !u!135 &1438106454
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1438106449}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 2.4
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1001 &1438668342
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -104356,11 +105007,11 @@ MonoBehaviour:
   CollisionTag: 
   EventReference:
     Guid:
-      Data1: -722206816
-      Data2: 1250809106
-      Data3: -1668308824
-      Data4: -1756086215
-    Path: event:/STA/STA - Fire/STA - Fire Sound
+      Data1: -783869370
+      Data2: 1078027509
+      Data3: 1874284455
+      Data4: 35753563
+    Path: event:/NS-Events/Atmos/NS Fire Crackle
   Event: 
   EventPlayTrigger: 1
   EventStopTrigger: 0
@@ -107957,6 +108608,42 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 443864, guid: a1b7b388612227843b7579e96f5def52, type: 3}
   m_PrefabInstance: {fileID: 1489751341}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1490023784 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 104350, guid: d87f80d13c8f1ac4e8d5a2a5f23d6df8, type: 3}
+  m_PrefabInstance: {fileID: 82263641}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1490023788
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1490023784}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 106558626
+      Data2: 1278592642
+      Data3: -1043290219
+      Data4: -1325937677
+    Path: event:/JEH-Events/wind1
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &1490944949
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -109876,6 +110563,14 @@ PrefabInstance:
       propertyPath: m_LocalRotation.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 64542865008824066, guid: 1b3885406e53cdf4d8fce05166e0899d, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 64542865008824066, guid: 1b3885406e53cdf4d8fce05166e0899d, type: 3}
+      propertyPath: m_ProvidesContacts
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -109937,7 +110632,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 126092, guid: 6ace688fef2f41d43a4e8eeab19c9523, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2072079381}
   m_SourcePrefab: {fileID: 100100000, guid: 6ace688fef2f41d43a4e8eeab19c9523, type: 3}
 --- !u!4 &1520571680 stripped
 Transform:
@@ -111295,6 +111993,9 @@ PrefabInstance:
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 197420, guid: 5372fde17819ad04b83f83d3d5140c4c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1530614981}
     - targetCorrespondingSourceObject: {fileID: 6182528322560897325, guid: 5372fde17819ad04b83f83d3d5140c4c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1530614979}
@@ -111332,6 +112033,42 @@ MonoBehaviour:
   m_LightCookieSize: {x: 1, y: 1}
   m_LightCookieOffset: {x: 0, y: 0}
   m_SoftShadowQuality: 0
+--- !u!1 &1530614980 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 197420, guid: 5372fde17819ad04b83f83d3d5140c4c, type: 3}
+  m_PrefabInstance: {fileID: 1530614976}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1530614981
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1530614980}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -783869370
+      Data2: 1078027509
+      Data3: 1874284455
+      Data4: 35753563
+    Path: event:/NS-Events/Atmos/NS Fire Crackle
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &1532390370
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -112882,13 +113619,47 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 104350, guid: d87f80d13c8f1ac4e8d5a2a5f23d6df8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1557462950}
   m_SourcePrefab: {fileID: 100100000, guid: d87f80d13c8f1ac4e8d5a2a5f23d6df8, type: 3}
 --- !u!4 &1557462946 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 474414, guid: d87f80d13c8f1ac4e8d5a2a5f23d6df8, type: 3}
   m_PrefabInstance: {fileID: 1557462945}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1557462950
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 574083565}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 106558626
+      Data2: 1278592642
+      Data3: -1043290219
+      Data4: -1325937677
+    Path: event:/JEH-Events/wind1
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &1557649963
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -118308,13 +119079,47 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 126092, guid: 6ace688fef2f41d43a4e8eeab19c9523, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1628756668}
   m_SourcePrefab: {fileID: 100100000, guid: 6ace688fef2f41d43a4e8eeab19c9523, type: 3}
 --- !u!4 &1628756663 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 461992, guid: 6ace688fef2f41d43a4e8eeab19c9523, type: 3}
   m_PrefabInstance: {fileID: 1628756662}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1628756668
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1415206199}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 106558626
+      Data2: 1278592642
+      Data3: -1043290219
+      Data4: -1325937677
+    Path: event:/JEH-Events/wind1
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &1629174844
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -118810,6 +119615,9 @@ PrefabInstance:
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 197420, guid: 5372fde17819ad04b83f83d3d5140c4c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1637330382}
     - targetCorrespondingSourceObject: {fileID: 6182528322560897325, guid: 5372fde17819ad04b83f83d3d5140c4c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1637330380}
@@ -118847,6 +119655,42 @@ MonoBehaviour:
   m_LightCookieSize: {x: 1, y: 1}
   m_LightCookieOffset: {x: 0, y: 0}
   m_SoftShadowQuality: 0
+--- !u!1 &1637330381 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 197420, guid: 5372fde17819ad04b83f83d3d5140c4c, type: 3}
+  m_PrefabInstance: {fileID: 1637330377}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1637330382
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1637330381}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -783869370
+      Data2: 1078027509
+      Data3: 1874284455
+      Data4: 35753563
+    Path: event:/NS-Events/Atmos/NS Fire Crackle
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &1637399524
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -122850,6 +123694,42 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 457458, guid: 41c35096e0cbfb242a2303d967e4aa22, type: 3}
   m_PrefabInstance: {fileID: 1693898092}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1695074601 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 104350, guid: d87f80d13c8f1ac4e8d5a2a5f23d6df8, type: 3}
+  m_PrefabInstance: {fileID: 360600593}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1695074605
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1695074601}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 2085604504
+      Data2: 1199193214
+      Data3: 1716491161
+      Data4: 1370269360
+    Path: event:/JEH-Events/windtwooooo
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &1695190063
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -124339,6 +125219,82 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 497066, guid: ed4751dea11af194482b9a88578df086, type: 3}
   m_PrefabInstance: {fileID: 1711352208}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1712048987 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 198566, guid: 8dc40ac2b8803944d9baecc2a1849364, type: 3}
+  m_PrefabInstance: {fileID: 1046450223}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1712048988
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1712048987}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 301414996
+      Data2: 1321386835
+      Data3: 2040255874
+      Data4: 437352031
+    Path: event:/JRE-Events/Other dialogue/Man at pond goodbye
+  Event: 
+  EventPlayTrigger: 4
+  EventStopTrigger: 3
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
+--- !u!135 &1712048990
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1712048987}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 4
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1712048992
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1712048987}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 16dd31a0dcffe4fc196e1a91e0aed14a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Man_at_pond:
+    Guid:
+      Data1: -2069455374
+      Data2: 1190060907
+      Data3: 1749508021
+      Data4: -1542323552
+    Path: event:/JRE-Events/Other dialogue/Man at pond
 --- !u!1001 &1712074990
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -131897,6 +132853,42 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 461992, guid: 6ace688fef2f41d43a4e8eeab19c9523, type: 3}
   m_PrefabInstance: {fileID: 1831268754}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1835267240 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 110288, guid: 5a4e7db6b5d138a48ac28d3c085acb34, type: 3}
+  m_PrefabInstance: {fileID: 263690346}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1835267244
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1835267240}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 106558626
+      Data2: 1278592642
+      Data3: -1043290219
+      Data4: -1325937677
+    Path: event:/JEH-Events/wind1
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &1836146312
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -134631,11 +135623,11 @@ MonoBehaviour:
   CollisionTag: 
   EventReference:
     Guid:
-      Data1: -722206816
-      Data2: 1250809106
-      Data3: -1668308824
-      Data4: -1756086215
-    Path: event:/STA/STA - Fire/STA - Fire Sound
+      Data1: -783869370
+      Data2: 1078027509
+      Data3: 1874284455
+      Data4: 35753563
+    Path: event:/NS-Events/Atmos/NS Fire Crackle
   Event: 
   EventPlayTrigger: 1
   EventStopTrigger: 0
@@ -135033,6 +136025,27 @@ MonoBehaviour:
   endquestTrigger: {fileID: 2051701259}
   playerHasEnteredSwordTrigger: 0
   playerHasSword: 0
+  pickupSoundEvent:
+    Guid:
+      Data1: -655989014
+      Data2: 1086967705
+      Data3: 2027376016
+      Data4: 1199776347
+    Path: event:/NS-Events/FX and UI/NS Samurai Sword Pickup
+  questStartEvent:
+    Guid:
+      Data1: -1372928863
+      Data2: 1274946504
+      Data3: 1251443585
+      Data4: 1114712542
+    Path: event:/NS-Events/FX and UI/NS Quest Accept
+  questEndEvent:
+    Guid:
+      Data1: 1088199656
+      Data2: 1137052614
+      Data3: 857576585
+      Data4: 93054701
+    Path: event:/NS-Events/FX and UI/NS Quest Complete
 --- !u!1001 &1880356381
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -135470,6 +136483,27 @@ MonoBehaviour:
   leekToCollect: {fileID: 2084742951}
   leekToGive: {fileID: 1126287214}
   questStarted: 0
+  pickupSoundEvent:
+    Guid:
+      Data1: 1070156582
+      Data2: 1167067714
+      Data3: -892982391
+      Data4: -432961277
+    Path: event:/NS-Events/FX and UI/NS Veg Pickup
+  questStartEvent:
+    Guid:
+      Data1: -1372928863
+      Data2: 1274946504
+      Data3: 1251443585
+      Data4: 1114712542
+    Path: event:/NS-Events/FX and UI/NS Quest Accept
+  questEndEvent:
+    Guid:
+      Data1: 1088199656
+      Data2: 1137052614
+      Data3: 857576585
+      Data4: 93054701
+    Path: event:/NS-Events/FX and UI/NS Quest Complete
 --- !u!1001 &1885336206
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -142860,13 +143894,47 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 104350, guid: d87f80d13c8f1ac4e8d5a2a5f23d6df8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1971142572}
   m_SourcePrefab: {fileID: 100100000, guid: d87f80d13c8f1ac4e8d5a2a5f23d6df8, type: 3}
 --- !u!4 &1971142568 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 474414, guid: d87f80d13c8f1ac4e8d5a2a5f23d6df8, type: 3}
   m_PrefabInstance: {fileID: 1971142567}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1971142572
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 838966010}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 2085604504
+      Data2: 1199193214
+      Data3: 1716491161
+      Data4: 1370269360
+    Path: event:/JEH-Events/windtwooooo
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &1973319024
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -144790,6 +145858,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 461992, guid: 6ace688fef2f41d43a4e8eeab19c9523, type: 3}
   m_PrefabInstance: {fileID: 2001381251}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2001955556 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 158746, guid: 4fea5a90bb0cca941a178051e6ea4b54, type: 3}
+  m_PrefabInstance: {fileID: 2058502076}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &2002632328
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -145640,6 +146713,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1067716995645594, guid: b4a5cf1272516ff4e8a48553e0e715f3, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1438106451}
+    - targetCorrespondingSourceObject: {fileID: 1067716995645594, guid: b4a5cf1272516ff4e8a48553e0e715f3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1438106454}
+    - targetCorrespondingSourceObject: {fileID: 1067716995645594, guid: b4a5cf1272516ff4e8a48553e0e715f3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1438106453}
   m_SourcePrefab: {fileID: 100100000, guid: b4a5cf1272516ff4e8a48553e0e715f3, type: 3}
 --- !u!1001 &2018719348
 PrefabInstance:
@@ -146067,6 +147146,42 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 468220, guid: ab7b2a78c153230498a3dcb55285599c, type: 3}
   m_PrefabInstance: {fileID: 2024907783}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2028231437 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 176998, guid: e5e4bafcab767fc459df0280771e3a88, type: 3}
+  m_PrefabInstance: {fileID: 1032834752}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2028231441
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2028231437}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 106558626
+      Data2: 1278592642
+      Data3: -1043290219
+      Data4: -1325937677
+    Path: event:/JEH-Events/wind1
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &2028823388
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -148704,13 +149819,47 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 158746, guid: 4fea5a90bb0cca941a178051e6ea4b54, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2058502080}
   m_SourcePrefab: {fileID: 100100000, guid: 4fea5a90bb0cca941a178051e6ea4b54, type: 3}
 --- !u!4 &2058502077 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 425318, guid: 4fea5a90bb0cca941a178051e6ea4b54, type: 3}
   m_PrefabInstance: {fileID: 2058502076}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &2058502080
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2001955556}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 106558626
+      Data2: 1278592642
+      Data3: -1043290219
+      Data4: -1325937677
+    Path: event:/JEH-Events/wind1
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &2060000117
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -149254,6 +150403,78 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 463350, guid: 4e31c5d88fdcdeb43a688ddc999aabdf, type: 3}
   m_PrefabInstance: {fileID: 2069949879}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2071257286 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 132596, guid: c8d48f4ada079cc42a6c3a3102ceb41b, type: 3}
+  m_PrefabInstance: {fileID: 970701108}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2071257290
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2071257286}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 106558626
+      Data2: 1278592642
+      Data3: -1043290219
+      Data4: -1325937677
+    Path: event:/JEH-Events/wind1
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
+--- !u!1 &2072079376 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 126092, guid: 6ace688fef2f41d43a4e8eeab19c9523, type: 3}
+  m_PrefabInstance: {fileID: 1520571679}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2072079381
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2072079376}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 106558626
+      Data2: 1278592642
+      Data3: -1043290219
+      Data4: -1325937677
+    Path: event:/JEH-Events/wind1
+  Event: 
+  EventPlayTrigger: 0
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &2072488337
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -150416,6 +151637,42 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 414070, guid: beba9d81b4a57ba4ba6efd32c5f3e818, type: 3}
   m_PrefabInstance: {fileID: 2097978069}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2099088044 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 190874, guid: a868a7c36da415147a7eaa14f3ba7577, type: 3}
+  m_PrefabInstance: {fileID: 555691012}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2099088048
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2099088044}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 106558626
+      Data2: 1278592642
+      Data3: -1043290219
+      Data4: -1325937677
+    Path: event:/JEH-Events/wind1
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &2099193424
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -152242,6 +153499,42 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 475264, guid: fce21d78c935cb94398126a3ac77cee2, type: 3}
   m_PrefabInstance: {fileID: 2127889266}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2128495799 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 131132, guid: 4b77a6cb1c8580346994640c3c000153, type: 3}
+  m_PrefabInstance: {fileID: 879282352}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2128495803
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2128495799}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 106558626
+      Data2: 1278592642
+      Data3: -1043290219
+      Data4: -1325937677
+    Path: event:/JEH-Events/wind1
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &2128847263
 PrefabInstance:
   m_ObjectHideFlags: 0

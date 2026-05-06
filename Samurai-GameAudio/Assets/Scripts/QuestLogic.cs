@@ -1,6 +1,8 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using FMODUnity;
+using FMOD.Studio;
 
 public class QuestLogic : MonoBehaviour
 {
@@ -20,6 +22,13 @@ public class QuestLogic : MonoBehaviour
 
     public bool playerHasEnteredSwordTrigger;
     public bool playerHasSword;
+
+    [SerializeField] EventReference pickupSoundEvent;
+    private EventInstance pickupSoundInstance;
+    [SerializeField] EventReference questStartEvent;
+    private EventInstance questStartInstance;
+    [SerializeField] EventReference questEndEvent;
+    private EventInstance questEndInstance;
     // Start is called before the first frame update
 
     void Start()
@@ -32,7 +41,9 @@ public class QuestLogic : MonoBehaviour
         questComplete = false;
         emperorsSwordEnd.SetActive(false);
 
-        
+        pickupSoundInstance = RuntimeManager.CreateInstance(pickupSoundEvent);
+        questStartInstance = RuntimeManager.CreateInstance(questStartEvent);
+        questEndInstance = RuntimeManager.CreateInstance(questEndEvent);
     }
 
     // Update is called once per frame
@@ -49,8 +60,10 @@ public class QuestLogic : MonoBehaviour
         {
             Destroy(emperorsSword);
             playerHasSword = true;
+            questStartInstance.start();
             pickupUI.SetActive(false);
             pickupInventory.SetActive(true);
+            pickupSoundInstance.start();
         }
 
     }
@@ -59,6 +72,7 @@ public class QuestLogic : MonoBehaviour
         if (endquestTrigger.GetComponent<EndQuestTrigger>().playerInEndTrigger == true && playerHasSword && Input.GetKeyDown(KeyCode.E))
         {
             questComplete = true;
+            questEndInstance.start();
             emperorsSwordEnd.SetActive(true);
             pickupUI.SetActive(false);
             playerHasSword = false;

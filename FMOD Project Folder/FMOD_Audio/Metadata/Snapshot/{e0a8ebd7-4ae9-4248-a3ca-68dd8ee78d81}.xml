@@ -51,7 +51,7 @@
 			<value>volume</value>
 		</property>
 		<property name="value">
-			<value>-8</value>
+			<value>3</value>
 		</property>
 		<relationship name="automatableObject">
 			<destination>{15a8443e-b335-4f81-996e-2f0c6b08d793}</destination>
