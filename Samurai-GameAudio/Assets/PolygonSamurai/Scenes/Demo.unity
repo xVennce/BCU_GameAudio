@@ -35085,6 +35085,26 @@ PrefabInstance:
       propertyPath: m_Cam
       value: 
       objectReference: {fileID: 656592858}
+    - target: {fileID: 6796265980278515709, guid: 7737647c22c1fc64a88d5cd030c352ce, type: 3}
+      propertyPath: drumLoopEvent.Path
+      value: event:/NS-Events/Score/Locked In Instrumental
+      objectReference: {fileID: 0}
+    - target: {fileID: 6796265980278515709, guid: 7737647c22c1fc64a88d5cd030c352ce, type: 3}
+      propertyPath: drumLoopEvent.Guid.Data1
+      value: 970167788
+      objectReference: {fileID: 0}
+    - target: {fileID: 6796265980278515709, guid: 7737647c22c1fc64a88d5cd030c352ce, type: 3}
+      propertyPath: drumLoopEvent.Guid.Data2
+      value: 1339678195
+      objectReference: {fileID: 0}
+    - target: {fileID: 6796265980278515709, guid: 7737647c22c1fc64a88d5cd030c352ce, type: 3}
+      propertyPath: drumLoopEvent.Guid.Data3
+      value: -1374451039
+      objectReference: {fileID: 0}
+    - target: {fileID: 6796265980278515709, guid: 7737647c22c1fc64a88d5cd030c352ce, type: 3}
+      propertyPath: drumLoopEvent.Guid.Data4
+      value: 2122073872
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -136004,6 +136024,20 @@ MonoBehaviour:
       Data3: 2027376016
       Data4: 1199776347
     Path: event:/NS-Events/FX and UI/NS Samurai Sword Pickup
+  questStartEvent:
+    Guid:
+      Data1: -1372928863
+      Data2: 1274946504
+      Data3: 1251443585
+      Data4: 1114712542
+    Path: event:/NS-Events/FX and UI/NS Quest Accept
+  questEndEvent:
+    Guid:
+      Data1: 1088199656
+      Data2: 1137052614
+      Data3: 857576585
+      Data4: 93054701
+    Path: event:/NS-Events/FX and UI/NS Quest Complete
 --- !u!1001 &1880356381
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -136448,6 +136482,20 @@ MonoBehaviour:
       Data3: -892982391
       Data4: -432961277
     Path: event:/NS-Events/FX and UI/NS Veg Pickup
+  questStartEvent:
+    Guid:
+      Data1: -1372928863
+      Data2: 1274946504
+      Data3: 1251443585
+      Data4: 1114712542
+    Path: event:/NS-Events/FX and UI/NS Quest Accept
+  questEndEvent:
+    Guid:
+      Data1: 1088199656
+      Data2: 1137052614
+      Data3: 857576585
+      Data4: 93054701
+    Path: event:/NS-Events/FX and UI/NS Quest Complete
 --- !u!1001 &1885336206
 PrefabInstance:
   m_ObjectHideFlags: 0

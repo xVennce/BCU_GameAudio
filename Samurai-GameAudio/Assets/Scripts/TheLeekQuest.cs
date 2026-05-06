@@ -23,6 +23,10 @@ public class TheLeekQuest : MonoBehaviour
 
     [SerializeField] EventReference pickupSoundEvent;
     private EventInstance pickupSoundInstance;
+    [SerializeField] EventReference questStartEvent;
+    private EventInstance questStartInstance;
+    [SerializeField] EventReference questEndEvent;
+    private EventInstance questEndInstance;
     // Start is called before the first frame update
     void Start()
     {
@@ -33,6 +37,8 @@ public class TheLeekQuest : MonoBehaviour
         leekToGive.SetActive(false);
         leekUIImage.SetActive(false);
         pickupSoundInstance = RuntimeManager.CreateInstance(pickupSoundEvent);
+        questStartInstance = RuntimeManager.CreateInstance(questStartEvent);
+        questEndInstance = RuntimeManager.CreateInstance(questEndEvent);
     }
 
     // Update is called once per frame
@@ -51,7 +57,7 @@ public class TheLeekQuest : MonoBehaviour
             if (Input.GetKeyDown(KeyCode.E))
             {
                 //Add your conversation here
-
+                questStartInstance.start();
                 questStarted = true;
                 pressToTalkUI.SetActive(false);
                 
@@ -83,6 +89,7 @@ public class TheLeekQuest : MonoBehaviour
             pressToGiveUI.SetActive(true);
             if (Input.GetKeyDown(KeyCode.E))
             {
+                questEndInstance.start();
                 doesPlayerHaveLeek = false;
                 pressToGiveUI.SetActive(false);
                 leekToGive.SetActive(true);

@@ -67,6 +67,8 @@ public class RRG_NinjaModes : MonoBehaviour
     private float heartBeatVolumeControl = 100;
     [SerializeField] EventReference drumFinishEvent;
     private EventInstance drumFinishInstance;
+    [SerializeField] EventReference drumLoopEvent;
+    private EventInstance drumLoopInstance;
     [SerializeField] EventReference outOfBreathEvent;
     private EventInstance outOfBreathInstance; 
     [SerializeField] EventReference musicEvent;
@@ -84,6 +86,7 @@ public class RRG_NinjaModes : MonoBehaviour
         modeSnapshot.stop(FMOD.Studio.STOP_MODE.IMMEDIATE);
         heartBeatInstance = RuntimeManager.CreateInstance(heartBeatEvent);
         drumFinishInstance = RuntimeManager.CreateInstance(drumFinishEvent);
+        drumLoopInstance = RuntimeManager.CreateInstance(drumLoopEvent);
         outOfBreathInstance = RuntimeManager.CreateInstance(outOfBreathEvent);
         musicInstance = RuntimeManager.CreateInstance(musicEvent);
     }
@@ -152,6 +155,7 @@ public class RRG_NinjaModes : MonoBehaviour
             SetFullscreenSpeedAplha(0.0f);
             modeSnapshot.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT);
             heartBeatInstance.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT);
+            drumLoopInstance.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT);
             musicInstance.start();
             isLockedIn = false;
         }
@@ -163,6 +167,7 @@ public class RRG_NinjaModes : MonoBehaviour
             targetFOV = increasedFOV; fovChangeSpeed = fovToIncreasedSpeed; //camera fov changes
             modeSnapshot.start();
             heartBeatInstance.start();
+            drumLoopInstance.start();
             musicInstance.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT);
             isLockedIn = true;
         }
