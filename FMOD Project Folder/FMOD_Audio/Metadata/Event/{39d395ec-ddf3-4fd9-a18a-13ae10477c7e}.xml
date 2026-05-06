@@ -32,6 +32,9 @@
 		<relationship name="timeline">
 			<destination>{00b0cc30-9f8f-4b36-970e-9293d08d0e0c}</destination>
 		</relationship>
+		<relationship name="banks">
+			<destination>{66909d9c-0991-4449-a975-24a0a30470dc}</destination>
+		</relationship>
 	</object>
 	<object class="EventMixer" id="{2cac12bc-23db-465b-af26-bcefd3e7ba12}">
 		<relationship name="masterBus">
@@ -107,6 +110,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{00b0cb2d-3cb4-43f8-bcf7-d1ea71e6fcc3}">
+		<property name="volume">
+			<value>-23</value>
+		</property>
 		<property name="name">
 			<value>Audio 1</value>
 		</property>
