@@ -63213,6 +63213,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 847700985}
+  - component: {fileID: 847700987}
   - component: {fileID: 847700986}
   m_Layer: 0
   m_Name: Player Height
@@ -63262,6 +63263,19 @@ MonoBehaviour:
       Data3: 2057713341
       Data4: 1410165090
     Path: event:/VEB-Events/Wind/WindParameters
+--- !u!114 &847700987
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 847700984}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 610dc448dab796b49aac44883c14be16, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  isOnMountainInspector: 0
 --- !u!1001 &847977068
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -117799,6 +117813,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c0b580b15b345b945b49208f8d57b96b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  colliderCount: 0
 --- !u!65 &1597740000
 BoxCollider:
   m_ObjectHideFlags: 0
