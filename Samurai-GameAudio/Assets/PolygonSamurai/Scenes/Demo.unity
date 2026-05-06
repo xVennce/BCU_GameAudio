@@ -60120,7 +60120,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 143088, guid: 32a02de6a6cf2194798f0e6e0e1c82ea, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1602583731}
+    - targetCorrespondingSourceObject: {fileID: 143088, guid: 32a02de6a6cf2194798f0e6e0e1c82ea, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1602583730}
   m_SourcePrefab: {fileID: 100100000, guid: 32a02de6a6cf2194798f0e6e0e1c82ea, type: 3}
 --- !u!1 &799974629 stripped
 GameObject:
@@ -70931,6 +70937,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c8d48f4ada079cc42a6c3a3102ceb41b, type: 3}
+--- !u!1 &952801402 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 143088, guid: 32a02de6a6cf2194798f0e6e0e1c82ea, type: 3}
+  m_PrefabInstance: {fileID: 799473332}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &952949854
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -118111,6 +118122,58 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 456556, guid: 32a02de6a6cf2194798f0e6e0e1c82ea, type: 3}
   m_PrefabInstance: {fileID: 799473332}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1602583730
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 952801402}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 1242433331
+      Data2: 1286670800
+      Data3: -531677054
+      Data4: -1357369812
+    Path: event:/NS-Events/Samurai (Dialogue) 2/Duties
+  Event: 
+  EventPlayTrigger: 3
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
+--- !u!135 &1602583731
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 952801402}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 5
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!4 &1602666900 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 496962, guid: bf927057f20014040b17e9dcc8dd8ecb, type: 3}
@@ -135254,6 +135317,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 469432, guid: 34a675b8d0a8d1942bf90a99edbc6178, type: 3}
   m_PrefabInstance: {fileID: 1853047531}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1853187507 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 180900, guid: 34eb8abfa715d5c49addc71b6079f6a8, type: 3}
+  m_PrefabInstance: {fileID: 1824444401}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1853427441
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -137795,6 +137863,7 @@ MonoBehaviour:
       Data3: -439955320
       Data4: 410674427
     Path: event:/NS-Events/Farmer (Dialogue)/Shopkeeper - Quest Complete
+  shopKeeper: {fileID: 1853187507}
 --- !u!1001 &1885336206
 PrefabInstance:
   m_ObjectHideFlags: 0

@@ -115,7 +115,8 @@
 	</object>
 	<object class="MixerBusEffectChain" id="{9f8fac10-470a-4fb6-9692-4bcb7e25ebc4}">
 		<relationship name="effects">
-			<destination>{3af17e26-0c84-4120-a018-fbbb031f49a8}</destination>
+			<destination>{3a5ca038-7393-45e9-9bac-69a47a3aa5ec}</destination>
+			<destination>{289caeca-0ca4-4aaf-a487-e1c93e1f6c66}</destination>
 			<destination>{ce5a2111-a53c-4612-ae39-eda1a06fc8d4}</destination>
 		</relationship>
 	</object>
