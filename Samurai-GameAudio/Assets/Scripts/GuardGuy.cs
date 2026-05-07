@@ -17,8 +17,11 @@ public class GuardGuy : MonoBehaviour
     private float randomVariance = 3f;
 
     private bool playerInside = false;
-    private Coroutine chatterRoutine;
+    private Coroutine YapRoutine;
 
+    
+    // plays a set oneshot when the player enters the collider
+    // starts a coroutine that shuffles random oneshots until collider is exited
     private void OnTriggerEnter(Collider other)
     {
         if (!other.CompareTag("Player"))
@@ -28,9 +31,11 @@ public class GuardGuy : MonoBehaviour
 
         Greet();
 
-        chatterRoutine = StartCoroutine(ChatterLoop());
+        YapRoutine = StartCoroutine(Yapper());
     }
 
+    
+    // stops the coroutine
     private void OnTriggerExit(Collider other)
     {
         if (!other.CompareTag("Player"))
@@ -38,21 +43,20 @@ public class GuardGuy : MonoBehaviour
 
         playerInside = false;
 
-        if (chatterRoutine != null)
+        if (YapRoutine != null)
         {
-            StopCoroutine(chatterRoutine);
-            chatterRoutine = null;
+            StopCoroutine(YapRoutine);
+            YapRoutine = null;
         }
     }
 
-    private IEnumerator ChatterLoop()
+    
+    // coroutine, waits a random time between each played oneshot
+    private IEnumerator Yapper()
     {
         while (playerInside)
         {
-            float waitTime = repeatDelay + Random.Range(
-                -randomVariance,
-                randomVariance
-            );
+            float waitTime = repeatDelay + Random.Range(-randomVariance, randomVariance);
 
             yield return new WaitForSeconds(waitTime);
 
@@ -63,19 +67,16 @@ public class GuardGuy : MonoBehaviour
         }
     }
 
+
+    // methods that play the oneshots, Yap plays the shuffled voice lines with the random time
+    // Greet plays the set oneshot whenever the player enters the collider
     private void Yap()
     {
-        RuntimeManager.PlayOneShotAttached(
-            YapLoop,
-            gameObject
-        );
+        RuntimeManager.PlayOneShotAttached(YapLoop, gameObject);
     }
 
     private void Greet()
     {
-        RuntimeManager.PlayOneShotAttached(
-            Greeting,
-            gameObject
-        );
+        RuntimeManager.PlayOneShotAttached(Greeting, gameObject);
     }
 }
