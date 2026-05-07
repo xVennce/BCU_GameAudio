@@ -59638,18 +59638,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   YapLoop:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: 429736331
+      Data2: 1231820860
+      Data3: -1789122391
+      Data4: 1856446485
+    Path: event:/STA/STA - Dialogue/STA - GuardGuy
   Greeting:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: -198474852
+      Data2: 1269154271
+      Data3: -1878643040
+      Data4: 1102365175
+    Path: event:/STA/STA - Dialogue/STA - GuardGuyGreeting
   repeatDelay: 7
   randomVariance: 2
 --- !u!65 &792813937
@@ -108333,18 +108333,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   VoiceA:
     Guid:
-      Data1: 1930700157
-      Data2: 1293149847
-      Data3: 1341406370
-      Data4: -303687701
-    Path: event:/STA/STA - Dialogue/STA - EmperorLine1
+      Data1: -1789604821
+      Data2: 1261187757
+      Data3: 1533985680
+      Data4: 1677890059
+    Path: event:/STA/STA - Dialogue/STA - Emperor1
   VoiceB:
     Guid:
-      Data1: 2127949796
-      Data2: 1220694696
-      Data3: -1574864972
-      Data4: 2127736434
-    Path: event:/STA/STA - Dialogue/STA - EmperorLine2
+      Data1: -979957266
+      Data2: 1309670864
+      Data3: -1816549498
+      Data4: 908168310
+    Path: event:/STA/STA - Dialogue/STA - Emperor2
 --- !u!1001 &1478277987
 PrefabInstance:
   m_ObjectHideFlags: 0

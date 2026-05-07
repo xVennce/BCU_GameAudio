@@ -97,9 +97,6 @@
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{b188309d-c746-4522-8351-7539e0a5049c}">
-		<property name="volume">
-			<value>8</value>
-		</property>
 		<property name="name">
 			<value>Complete</value>
 		</property>
@@ -118,6 +115,7 @@
 			<destination>{71ee2460-72e9-4c7b-9814-f2536bb22fe3}</destination>
 			<destination>{db914470-ffe0-4e10-aaa4-892c90541d25}</destination>
 			<destination>{84e22c05-aeec-4fec-9234-742a06894bc3}</destination>
+			<destination>{c0abe049-2453-48bb-9996-db6511f316b7}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{f261a579-782b-436a-9566-a571fab801a0}" />
@@ -128,11 +126,7 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{fdfdfe61-da7d-4eaf-ac35-4f2a237bfd48}" />
-	<object class="SpatialiserEffect" id="{68176301-4100-4316-81dc-41c81db9f13e}">
-		<property name="distanceRolloffType">
-			<value>3</value>
-		</property>
-	</object>
 	<object class="MixerBusFader" id="{84e22c05-aeec-4fec-9234-742a06894bc3}" />
+	<object class="SpatialiserEffect" id="{c0abe049-2453-48bb-9996-db6511f316b7}" />
 	<object class="MixerBusFader" id="{004cc59f-5cfd-4d14-8ded-ebe272d760e4}" />
 </objects>
